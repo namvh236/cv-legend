@@ -1,0 +1,32 @@
+# --- Generated output: rebuilt by running the workflow ---
+/papers/
+/results/
+/final_result/
+
+# --- Python / uv ---
+.venv/
+__pycache__/
+*.py[cod]
+.python-version
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+
+# --- Secrets / local config ---
+.env
+.env.*
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
+
+# --- Temp / partial downloads ---
+*.part
+*.tmp
+*.log
+AGENTS.md
+uv.lock
