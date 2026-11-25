@@ -102,10 +102,10 @@ notes: Người dùng đồng ý 2026-10-06. Một `paper.md` / paper + `figures
 
 ### Q-010 — P1.1: loss nào (eq 8 MSE hay eq 9 MAP) được dùng cho kết quả MNIST?
 
-status: open (đã kiểm lại 2026-11-03: Sec II-C trình bày cả MSE (8) và MAP (9), Sec III-B chỉ nêu lịch tốc độ học; paper không nói rõ loss nào; không có nguồn khác)
+status: open (đối chiếu lại 2026-11-25: PDF trang 9 trình bày MSE và MAP, trang 10–11 báo lịch và kết quả MNIST nhưng không chỉ định loss)
 priority: low
 related_papers: P1.1
-notes: FACT: tài liệu P1.1 ghi "Paper không nêu loss dùng cho kết quả MNIST" ở mục 7 (phân tích phản biện) và dòng "Không nêu" của bảng cấu hình huấn luyện. Chỉ đóng nếu có nguồn chính thức khác.
+notes: FACT: bảng cấu hình huấn luyện của bản viết lại giữ nguyên lưu ý paper không nói rõ loss đã dùng để báo kết quả MNIST. Chỉ đóng nếu có nguồn chính thức khác.
 
 ## Comparison questions
 
@@ -114,4 +114,4 @@ notes: FACT: tài liệu P1.1 ghi "Paper không nêu loss dùng cho kết quả 
 status: closed (2026-11-06, P1.1 và P1.2 được duyệt)
 priority: medium
 related_papers: P1.1, P1.2
-notes: FACT: bảng so sánh nằm ở mục 8 của `results/01-cnn-deeplearning/gradient-based-learning-applied-to-document-recognition/<slug>.md` (nguồn: research file mục 6.5). LeNet-5: 7 tầng có tham số, tanh có tỉ lệ $1{,}7159\tanh(2x/3)$, lấy mẫu con trung bình 2×2 không chồng lấn có hệ số huấn luyện được, đầu ra 10 đơn vị RBF, 60.000 tham số. AlexNet (verified từ bài AlexNet): 8 tầng, ReLU, max pooling cửa sổ 3 bước 2 chồng lấn, softmax 1.000 lớp, dropout 0,5, 60,95 triệu tham số tính lại (khoảng một nghìn lần).
+notes: FACT: mục 8 của bản LeNet-5 viết lại so sánh weight sharing, subsampling và hàm tanh có tỉ lệ với các lựa chọn về sau. AlexNet giữ convolution dùng chung trọng số nhưng dùng overlapping max pooling, ReLU và softmax. Căn cứ: claim C4 của research LeNet-5 và trang 3–4 PDF AlexNet.

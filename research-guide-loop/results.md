@@ -7,9 +7,9 @@
 
 | ID | Paper | File | Ngày hoàn thành |
 | --- | --- | --- | --- |
-| P1.1 | Gradient-Based Learning Applied to Document Recognition (LeNet-5) | `../results/01-cnn-deeplearning/gradient-based-learning-applied-to-document-recognition/gradient-based-learning-applied-to-document-recognition.md` | 2026-11-06 |
-| P1.2 | ImageNet Classification with Deep Convolutional Neural Networks (AlexNet) | `../results/01-cnn-deeplearning/alexnet/alexnet.md` | 2026-11-06 |
-| P1.3 | Very Deep Convolutional Networks for Large-Scale Image Recognition (VGG) | `../results/01-cnn-deeplearning/vgg/vgg.md` | 2026-11-06 |
+| P1.1 | Gradient-Based Learning Applied to Document Recognition (LeNet-5) | `../results/01-cnn-deeplearning/gradient-based-learning-applied-to-document-recognition/gradient-based-learning-applied-to-document-recognition.md` | 2026-11-25 (viết lại) |
+| P1.2 | ImageNet Classification with Deep Convolutional Neural Networks (AlexNet) | `../results/01-cnn-deeplearning/alexnet/alexnet.md` | 2026-11-25 (viết lại) |
+| P1.3 | Very Deep Convolutional Networks for Large-Scale Image Recognition (VGG) | `../results/01-cnn-deeplearning/vgg/vgg.md` | 2026-11-25 (viết lại) |
 | P1.4 | Going Deeper with Convolutions (GoogLeNet) | `../results/01-cnn-deeplearning/inception-googlenet/inception-googlenet.md` | 2026-11-06 |
 | P1.5 | Deep Residual Learning for Image Recognition (ResNet) | `../results/01-cnn-deeplearning/resnet/resnet.md` | 2026-11-06 |
 | P1.6 | Batch Normalization | `../results/01-cnn-deeplearning/batch-normalization/batch-normalization.md` | 2026-11-06 |
@@ -40,6 +40,10 @@
 | P3.6 | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5) | `../results/03-attention-transformer-nlp/t5/t5.md` | 2026-11-25 |
 
 ## Insights đã xác nhận (cross-paper)
+
+- FACT — LeNet-5: trên MNIST test, lỗi giảm từ 0,95% xuống 0,8% khi thêm ảnh méo dạng, vẫn giữ 20 lượt với 60.000 mẫu mỗi lượt. Paper trình bày hai loss nhưng không nêu rõ loss dùng trong phép thử. Nguồn: `../results/01-cnn-deeplearning/gradient-based-learning-applied-to-document-recognition/gradient-based-learning-applied-to-document-recognition.research.md`, PDF trang 9–11.
+- FACT — AlexNet: 18,2% top-5 error là kết quả validation ILSVRC-2012 của một network; 15,3% là kết quả test của ensemble bảy network. Không ghép hai số thành một ablation. Nguồn: `../results/01-cnn-deeplearning/alexnet/alexnet.research.md`, Table 2 PDF.
+- FACT — VGG: top-5 error trên ILSVRC-2014 test là 7,3% cho bài nộp bảy network và 6,8% cho hai network kết hợp dense evaluation với multi-crop sau cuộc thi. Bảng so sánh chỉ ghi “1 net” cho top-5 test error 7,0%, không xác nhận đó là cấu hình E. Nguồn: `../results/01-cnn-deeplearning/vgg/vgg.research.md`, Tables 6–7 PDF.
 
 - FACT — R-CNN: trên VOC 2007 test, T-Net fine-tuned dùng fc7 đạt 54,2% mAP, thêm hồi quy khung đạt 58,5%. Bản giải thích phân biệt mức tăng 8,0 điểm khi so tầng tốt nhất trước/sau fine-tuning với 9,5 điểm khi giữ fc7 cố định. Nguồn và phép tính: `../results/02-object-detection-segmentation/r-cnn/r-cnn.research.md`, Tables 2–3 của nguồn.
 - FACT — Fast R-CNN: với VGG16 trên VOC07 test, multi-task loss đạt 66,9% mAP so với 64,0% khi học phân loại rồi thêm hồi quy; cùng phép thử một tỉ lệ, Fast R-CNN rút thời gian mạng từ 47,0 xuống 0,32 giây/ảnh so với R-CNN. Thời gian của Fast R-CNN chưa tính tạo proposal; ranh giới đo của baseline không được nguồn nêu rõ. Chi tiết: `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.research.md`, Tables 1 và 6 của nguồn.

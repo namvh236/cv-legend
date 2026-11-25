@@ -273,3 +273,8 @@
 ## 2026-11-25 — Chuẩn Explain: dạy lại trước khi đào sâu (DEC-033)
 
 - FACT: cập nhật chuẩn giọng văn và workflow: giữ tên kỹ thuật tiếng Anh, giải thích bằng ví dụ trước khi gọi tên, đánh dấu phần phân tích, kiểm dạy lại trước cổng B. Không chỉnh các paper đã có.
+
+## 2026-11-25 — Viết lại LeNet-5, AlexNet và VGG
+
+- FACT: P1.1–P1.3 được viết trực tiếp thành một bản tiếng Việt theo DEC-030/033; cổng A/B và kiểm dạy lại đều đạt. Khôi phục công thức và ký hiệu bị mất ở LeNet-5/AlexNet; sửa định dạng bảng VGG sau khi chốt PDF arXiv v6.
+- FACT: đã xem đủ 17/17/16 trang; lint 0 lỗi với 55/34/16 cảnh báo có lý do. Bàn giao lại `1-LeNet.pdf`, `2-AlexNet.pdf` và `4-VGG.pdf`; các PDF nguồn không đổi.
