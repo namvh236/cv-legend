@@ -283,3 +283,8 @@
 
 - FACT: P1.4, P1.5 và P1.7 được viết trực tiếp thành một bản tiếng Việt mỗi paper; kiểm dạy lại và cổng A/B đạt. Sửa tám tham chiếu bảng và khôi phục bảng định vị ResNet; khôi phục công thức, ô bảng và crop riêng Fig 10/11 của Dropout sau đối chiếu PDF.
 - FACT: xem đủ 9/13/10 trang; lint 0 lỗi, cảnh báo 4/4/0 có lý do. Bàn giao lại `5-GoogLeNet.pdf`, `7-ResNet.pdf`, `3-Dropout.pdf`; ba PDF gốc khớp byte với bản nguồn. Tiếp tục P3.7.
+
+## 2026-11-25 — Viết lại Batch Normalization
+
+- FACT: P1.6 qua kiểm dạy lại và hai cổng nguồn. Khôi phục hai thuật toán và tham chiếu đường accuracy bị sai trong LaTeXML; giữ rõ các kích thước mâu thuẫn trong phụ lục Inception.
+- FACT: lint 0 lỗi/0 cảnh báo, đã xem đủ 9 trang. Bàn giao `6-BatchNorm.pdf`; bản gốc không đổi. Bảy paper P1.1–P1.7 đã qua workflow DEC-030/033.
