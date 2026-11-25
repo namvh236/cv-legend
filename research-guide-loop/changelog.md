@@ -278,3 +278,8 @@
 
 - FACT: P1.1–P1.3 được viết trực tiếp thành một bản tiếng Việt theo DEC-030/033; cổng A/B và kiểm dạy lại đều đạt. Khôi phục công thức và ký hiệu bị mất ở LeNet-5/AlexNet; sửa định dạng bảng VGG sau khi chốt PDF arXiv v6.
 - FACT: đã xem đủ 17/17/16 trang; lint 0 lỗi với 55/34/16 cảnh báo có lý do. Bàn giao lại `1-LeNet.pdf`, `2-AlexNet.pdf` và `4-VGG.pdf`; các PDF nguồn không đổi.
+
+## 2026-11-25 — Viết lại GoogLeNet, ResNet và Dropout
+
+- FACT: P1.4, P1.5 và P1.7 được viết trực tiếp thành một bản tiếng Việt mỗi paper; kiểm dạy lại và cổng A/B đạt. Sửa tám tham chiếu bảng và khôi phục bảng định vị ResNet; khôi phục công thức, ô bảng và crop riêng Fig 10/11 của Dropout sau đối chiếu PDF.
+- FACT: xem đủ 9/13/10 trang; lint 0 lỗi, cảnh báo 4/4/0 có lý do. Bàn giao lại `5-GoogLeNet.pdf`, `7-ResNet.pdf`, `3-Dropout.pdf`; ba PDF gốc khớp byte với bản nguồn. Tiếp tục P3.7.

@@ -422,10 +422,13 @@ def pdf_to_md(pdf: Path, figdir: Path, slug: str) -> tuple[str, list[str]]:
     doc = pymupdf.open(pdf)
     chunks = pymupdf4llm.to_markdown(doc, page_chunks=True, header=False, footer=False, use_ocr=False)
     pages_md, dropped = [], 0
-    table_crops = _read_errata().get("pdf_table_crops", {}).get(slug, {})
+    errata = _read_errata()
+    table_crops = errata.get("pdf_table_crops", {}).get(slug, {})
+    figure_crops = errata.get("pdf_figure_crops", {}).get(slug, {})
     crop_notes = []
     for pno, chunk in enumerate(chunks, 1):
         page, text, boxes = doc[pno - 1], chunk["text"], chunk["page_boxes"]
+        figure_overrides = figure_crops.get(str(pno), {}).copy()
         table_crop = None
         if spec := table_crops.get(str(pno)):
             table_crop = _pdf_table_crop(page, text, boxes, figdir, spec)
@@ -469,6 +472,13 @@ def pdf_to_md(pdf: Path, figdir: Path, slug: str) -> tuple[str, list[str]]:
         figure_areas = []
 
         def crop(rect: pymupdf.Rect, name: str, alt: str, pos: int, caption_text: str | None = None) -> None:
+            if spec := figure_overrides.pop(name, None):
+                verified = pymupdf.Rect(spec["rect"])
+                if verified.is_empty or not page.rect.contains(verified):
+                    crop_notes.append(f"Erratum không khớp: vùng {name} trên trang {pno}.")
+                    return
+                rect = verified
+                crop_notes.append(f"Đã giữ {name} theo ảnh cắt trang {pno} để tách đúng hình.")
             path = figdir / name
             if path.exists():  # same number twice (continued figure) → keep both
                 path = figdir / f"{path.stem}-p{pno:03d}.png"
@@ -483,6 +493,12 @@ def pdf_to_md(pdf: Path, figdir: Path, slug: str) -> tuple[str, list[str]]:
             for r in rects[1:]:
                 union = union | r
             crop(union, f"{kind}-{num:02d}.png", f"{'Fig.' if kind == 'fig' else 'Table'} {num}", pos, caption_text)
+        for name, spec in tuple(figure_overrides.items()):
+            anchor = spec.get("anchor")
+            if not anchor or text.count(anchor) != 1:
+                crop_notes.append(f"Erratum không khớp: neo {name} trên trang {pno}.")
+                continue
+            crop(page.rect, name, f"Fig. {int(Path(name).stem.split('-')[1])}", text.index(anchor))
         for k, (r, pos) in enumerate(lone, 1):
             crop(r, f"p{pno:03d}-{k}.png", f"Hình không caption, trang {pno}", pos)
         for r, pos in glyphs:
