@@ -323,3 +323,7 @@
 
 - FACT: theo phản hồi người dùng, dùng `bounding box`, giải thích bằng hình chữ nhật bao quanh vật thể ở lần đầu; giữ `proposal` và `anchor` là hai khái niệm riêng. Cập nhật cả nhãn trục hình anchor tự vẽ; không đổi số liệu, công thức hay hình gốc.
 - FACT: kiểm dạy lại và kiểm lại cổng B đạt; lint 0 lỗi; đã xem đủ 11/14/14 trang và thay ba PDF bàn giao. Các PDF nguồn không đổi.
+
+## 2026-11-30 — Sửa trích xuất DINO và kiểm lại cổng A
+
+- FACT: V1.2 giữ một phụ lục đúng phiên bản, phục hồi số trích dẫn và hai dòng code bị mất, thay panel HTML rời bằng 13 ảnh PDF đã chốt. Đối chiếu đủ 21 trang; DINO qua cổng A. Chưa viết bản giải thích.

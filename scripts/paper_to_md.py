@@ -240,13 +240,101 @@ def _expand_rowspans(root: Tag) -> None:
             pending = next_pending
 
 
+def _remove_html_appendix_copy(root: Tag, spec: dict) -> str:
+    """Keep the integrated appendix and restore citations hijacked by the standalone copy."""
+    duplicate = root.find(id=spec["copy"])
+    main = root.find(id=spec["bibliography"])
+    appendix = root.find(id=spec["appendix"])
+    if duplicate is None or main is None or appendix is None or duplicate in appendix.parents:
+        raise RuntimeError("HTML appendix and bibliography no longer match errata")
+
+    def entries(bib: Tag) -> dict[str, Tag]:
+        by_title = {}
+        for entry in bib.select(".ltx_bibitem"):
+            blocks = entry.select(".ltx_bibblock")
+            if len(blocks) < 2:
+                raise RuntimeError(f"HTML citation has no title: {entry.get('id')}")
+            title = " ".join(blocks[1].get_text(" ", strip=True).split()).casefold()
+            if title in by_title:
+                raise RuntimeError(f"Ambiguous HTML bibliography title: {title}")
+            by_title[title] = entry
+        return by_title
+
+    originals = entries(main)
+    copies = entries(duplicate)
+    if not copies or copies.keys() - originals.keys():
+        raise RuntimeError("Standalone bibliography is not a subset of the integrated bibliography")
+    labels = {f"#{entry['id']}": originals[title] for title, entry in copies.items()}
+    duplicate.decompose()
+    repaired = 0
+    for link in root.select(".ltx_cite a[href]"):
+        if target := labels.get(link["href"]):
+            link["href"] = f"#{target['id']}"
+            link.string = target.select_one(".ltx_tag_bibitem").get_text(strip=True)[1:-1]
+            repaired += 1
+    return f"Đã bỏ bản phụ lục LaTeXML trùng và khôi phục {repaired} số trích dẫn theo danh mục của PDF."
+
+
+def _open_crop_pdf(pdf: Path, spec: dict) -> pymupdf.Document:
+    if not pdf.is_file() or hashlib.sha256(pdf.read_bytes()).hexdigest() != spec["pdf_sha256"]:
+        raise RuntimeError(f"{pdf}: source PDF SHA-256 differs from verified figure crops")
+    return pymupdf.open(pdf)
+
+
+def _write_html_pdf_crop(doc: pymupdf.Document, target: Path, crop: dict) -> str:
+    pno = crop["page"]
+    rect = pymupdf.Rect(crop["rect"])
+    if not 1 <= pno <= len(doc) or rect.is_empty or not doc[pno - 1].rect.contains(rect):
+        raise RuntimeError(f"{doc.name}: invalid crop for {target.name} on page {pno}")
+    write_atomic(target, doc[pno - 1].get_pixmap(dpi=crop["dpi"], clip=rect).tobytes("png"))
+    return f"Đã giữ {target.name} theo ảnh cắt trang {pno} của PDF: {crop['why']}."
+
+
+def _insert_html_pdf_crops(
+    root: Tag, pdf: Path, figdir: Path, spec: dict, placeholder: Callable[[str], str]
+) -> list[str]:
+    crops = [(name, crop) for name, crop in spec["figures"].items() if "element_id" in crop]
+    if not crops:
+        return []
+    notes = []
+    figdir.mkdir(parents=True, exist_ok=True)
+    with _open_crop_pdf(pdf, spec) as doc:
+        for name, crop in crops:
+            nodes = root.find_all(id=crop["element_id"])
+            if len(nodes) != 1:
+                raise RuntimeError(f"{pdf}: expected one HTML element for {name}")
+            node = nodes[0]
+            captions = [caption.extract() for caption in node.find_all("figcaption")]
+            if len(captions) > 1:
+                raise RuntimeError(f"{pdf}: cannot replace multiple captions with {name}")
+            notes.append(_write_html_pdf_crop(doc, figdir / name, crop))
+            node.clear()
+            node.append(placeholder(f"\n\n![{crop['alt']}](figures/{name})\n\n"))
+            for caption in captions:
+                node.append(caption)
+    return notes
+
+
 def html_to_md(
-    html: str, base_url: str, figdir: Path, archive_images: dict[str, bytes] | None = None
+    html: str, base_url: str, figdir: Path, archive_images: dict[str, bytes] | None = None,
+    *, pdf: Path | None = None, slug: str = "",
 ) -> tuple[str, list[str]]:
     """LaTeXML/plain HTML → Markdown. Math → placeholders → LaTeX, so markdownify can't escape it."""
     soup = BeautifulSoup(html, "html.parser")
     root = soup.find("article", class_="ltx_document") or soup.body or soup
     warnings: list[str] = []
+    pieces: list[str] = []
+
+    def placeholder(md: str) -> str:
+        pieces.append(md)
+        return f"MDPIECE{len(pieces) - 1}X"
+
+    errata = _read_errata() if slug else {}
+    if spec := errata.get("html_duplicate_appendix", {}).get(slug):
+        warnings.append(_remove_html_appendix_copy(root, spec))
+    if pdf is not None and (spec := errata.get("html_pdf_figure_crops", {}).get(slug)):
+        warnings.extend(_insert_html_pdf_crops(root, pdf, figdir, spec, placeholder))
+
     if errors := len(root.select(".ltx_ERROR")):
         warnings.append(f"LaTeXML báo {errors} lỗi chuyển đổi (macro không hỗ trợ) — đối chiếu đoạn đó với paper.pdf.")
     for tag in root.find_all(["script", "style", "nav", "button", "header", "footer"]):
@@ -254,12 +342,6 @@ def html_to_md(
     _unwrap_pictures(root, soup)
     for tag in root.select(".ltx_tag"):  # "1Introduction" → "1 Introduction", "Figure 1:" spacing
         tag.append(" ")
-
-    pieces: list[str] = []
-
-    def placeholder(md: str) -> str:
-        pieces.append(md)
-        return f"MDPIECE{len(pieces) - 1}X"
 
     for bibliography in root.select(".ltx_bibliography"):
         bibliography.insert_after(placeholder(f"\n\n{REFERENCES_END}\n\n"))
@@ -414,30 +496,22 @@ def _archive_images(folder: Path, slug: str) -> dict[str, bytes]:
 
 
 def _restore_html_figures(pdf: Path, figdir: Path, slug: str, md: str) -> tuple[str, list[str]]:
-    spec = _read_errata().get("html_pdf_figure_crops", {}).get(slug)
-    if spec is None:
+    spec = _read_errata().get("html_pdf_figure_crops", {}).get(slug, {})
+    crops = [(name, crop) for name, crop in spec.get("figures", {}).items() if "element_id" not in crop]
+    if not crops:
         return md, []
-    if not pdf.is_file() or hashlib.sha256(pdf.read_bytes()).hexdigest() != spec["pdf_sha256"]:
-        raise RuntimeError(f"{pdf}: source PDF SHA-256 differs from verified figure crops")
-
     notes = []
-    with pymupdf.open(pdf) as doc:
-        for name, crop in spec["figures"].items():
+    with _open_crop_pdf(pdf, spec) as doc:
+        for name, crop in crops:
             ref = f"(figures/{name})"
-            pno = crop["page"]
-            rect = pymupdf.Rect(crop["rect"])
-            if md.count(ref) != 1 or rect.is_empty or not 1 <= pno <= len(doc):
-                raise RuntimeError(f"{slug}: invalid or unmatched HTML figure crop for {name}")
-            page = doc[pno - 1]
-            if not page.rect.contains(rect):
-                raise RuntimeError(f"{slug}: HTML figure crop for {name} is outside page {pno}")
+            if md.count(ref) != 1:
+                raise RuntimeError(f"{slug}: unmatched HTML figure crop for {name}")
             old = figdir / name
             new = old.with_suffix(".png")
-            write_atomic(new, page.get_pixmap(dpi=crop["dpi"], clip=rect).tobytes("png"))
+            notes.append(_write_html_pdf_crop(doc, new, crop))
             if old != new:
                 old.unlink(missing_ok=True)
             md = md.replace(ref, f"(figures/{new.name})")
-            notes.append(f"Đã giữ {new.name} theo ảnh cắt trang {pno} của PDF: {crop['why']}.")
     return md, notes
 
 
@@ -635,8 +709,10 @@ def convert(t: dict, engine: str, force: bool) -> str:
 
     md, warnings, used = None, [], None
     if engine in ("auto", "html") and t["arxiv_id"]:
+        spec = _read_errata().get("html_duplicate_appendix", {}).get(t["slug"], {})
+        html_id = spec.get("arxiv_id", t["arxiv_id"])
         for pattern in ARXIV_HTML:
-            url = pattern.format(t["arxiv_id"])
+            url = pattern.format(html_id)
             try:
                 body, _ = http_get(url)
             except RuntimeError as e:
@@ -646,7 +722,7 @@ def convert(t: dict, engine: str, force: bool) -> str:
             if "ltx_document" not in html:
                 warnings.append(f"{url}: không phải trang LaTeXML")
                 continue
-            md, w = html_to_md(html, url, figdir, _archive_images(folder, t["slug"]))
+            md, w = html_to_md(html, url, figdir, _archive_images(folder, t["slug"]), pdf=pdf, slug=t["slug"])
             warnings, used = w, f"html ({url})"
             break
     elif engine in ("auto", "html") and html_file.exists():

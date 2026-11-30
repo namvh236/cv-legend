@@ -111,8 +111,8 @@ notes: FACT: bảng cấu hình huấn luyện của bản viết lại giữ ng
 
 status: open (2026-11-30)
 priority: high
-related_papers: V1.2–V1.7
-notes: FACT: DINO lệch số trích dẫn/phụ lục và mất dòng pseudocode; iBOT trỏ nhầm bảng/hình; DINOv2 và Registers mất dấu đánh dấu kết quả; ADE20K mất ánh xạ tác giả–cơ quan và nhóm cột; DINOv3 tách Bảng 9 mất tên model và trỏ nhầm Bảng 8. Vị trí PDF/dòng Markdown, phạm vi chưa kiểm và SHA-256 ở mục cổng A của từng `.research.md` trong `../paper-vlm/results/01-foundations-patch-features/`. Không dùng bản đang bị chặn cho Research.
+related_papers: V1.3–V1.7
+notes: FACT: DINO đã qua cổng A sau khi sửa trích xuất. Còn mở: iBOT trỏ nhầm bảng/hình; DINOv2 và Registers mất dấu đánh dấu kết quả; ADE20K mất ánh xạ tác giả–cơ quan và nhóm cột; DINOv3 tách Bảng 9 mất tên model và phần fine-grained classification trỏ sai bảng. Bằng chứng PDF/Markdown và SHA-256 ở mục cổng A của từng `.research.md` trong `../paper-vlm/results/01-foundations-patch-features/`. Không dùng bản đang bị chặn cho Research.
 
 ## Comparison questions
 

@@ -43,5 +43,5 @@
 
 ## Paper-vlm — Session 1 (tracker riêng)
 
-- **FACT:** Đã tạo 7 bản `paper.md` theo thứ tự đọc. Chỉ ViT qua cổng A; không mở Research/Editorial theo phạm vi lần này. Bằng chứng tại `../paper-vlm/results/01-foundations-patch-features/<slug>/<slug>.research.md`.
-- **Blocker:** V1.2–V1.7 còn sai lệch trích xuất; xem Q-016 và tracker `../paper-vlm/plan.md`. Khi mở lại, xử lý lần lượt từ DINO và đối chiếu lại với PDF trước khi dùng Markdown làm nguồn Research. Không thay đổi công việc của backlog chính.
+- **FACT:** Đã tạo 7 bản `paper.md` theo thứ tự đọc. ViT và DINO đã qua cổng A; chưa mở Research/Editorial. Bằng chứng tại `../paper-vlm/results/01-foundations-patch-features/<slug>/<slug>.research.md`.
+- **Blocker:** V1.3–V1.7 còn sai lệch trích xuất; xem Q-016 và tracker `../paper-vlm/plan.md`. Lượt sửa tiếp theo bắt đầu từ iBOT. Không thay đổi công việc của backlog chính.
