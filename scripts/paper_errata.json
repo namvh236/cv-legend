@@ -1,4 +1,16 @@
 {
+  "vit": [
+    {"find": "Alexey Dosovitskiy, Lucas Beyer\\*", "replace": "Alexey Dosovitskiy\\*†, Lucas Beyer\\*", "count": 1, "page": "1", "why": "Khôi phục dấu đóng góp và cố vấn gắn với tác giả như trong PDF"},
+    {"find": "Jakob Uszkoreit, Neil Houlsby\n", "replace": "Jakob Uszkoreit, Neil Houlsby\\*†\n", "count": 1, "page": "1", "why": "Khôi phục dấu đóng góp và cố vấn gắn với tác giả như trong PDF"},
+    {"find": "Figure 4 shows the results after fine-tuning to ImageNet", "replace": "Figure 3 shows the results after fine-tuning to ImageNet", "count": 1, "page": "6", "why": "Tham chiếu Figure 3 bị LaTeXML gán số của Figure 4 trong khối gộp"},
+    {"find": "Figure 4 also shows the performance region spanned by BiT", "replace": "Figure 3 also shows the performance region spanned by BiT", "count": 1, "page": "6", "why": "Tham chiếu Figure 3 bị LaTeXML gán số của Figure 4 trong khối gộp"},
+    {"find": "Table 5 corresponds to Figure 4 from the paper", "replace": "Table 5 corresponds to Figure 3 from the paper", "count": 1, "page": "14", "why": "Tham chiếu Figure 3 bị LaTeXML gán số của Figure 4 trong khối gộp"},
+    {"find": "These values correspond to Figure 4 in the main text.", "replace": "These values correspond to Figure 3 in the main text.", "count": 1, "page": "15", "why": "Tham chiếu Figure 3 bị LaTeXML gán số của Figure 4 trong khối gộp"},
+    {"find": "\\mathbf{z}\\mathbf{U}_{qkv} \\displaystyle\\mathbf{U}_{qkv}", "replace": "\\mathbf{z}\\mathbf{U}_{qkv}\\qquad\\displaystyle\\mathbf{U}_{qkv}", "count": 1, "page": "13", "why": "Giữ khoảng tách giữa phương trình và điều kiện kích thước như trên PDF"},
+    {"find": "/\\sqrt{D_{h}}\\right) \\displaystyle A \\displaystyle\\in", "replace": "/\\sqrt{D_{h}}\\right)\\qquad\\displaystyle A \\displaystyle\\in", "count": 1, "page": "13", "why": "Giữ khoảng tách giữa phương trình và điều kiện kích thước như trên PDF"},
+    {"find": "\\,\\mathbf{U}_{msa} \\displaystyle\\mathbf{U}_{msa}", "replace": "\\,\\mathbf{U}_{msa}\\qquad\\displaystyle\\mathbf{U}_{msa}", "count": 1, "page": "13", "why": "Giữ khoảng tách giữa phương trình và điều kiện kích thước như trên PDF"},
+    {"find": "Breakdown of VTAB-1k performance across tasks.", "replace": "Breakdown of VTAB-1k performance across tasks. Column markers in the PDF: red (Caltech101 through SVHN), green (Camelyon through Retinopathy), blue (Clevr-Count through sNORB-Elev), pink (Mean).", "count": 1, "page": "22", "why": "Ghi lại các nhóm cột được phân cách và đánh dấu màu ở Table 9"}
+  ],
   "senet": [
     {"find": "Li Shen\n[^†]", "replace": "Li Shen", "count": 1, "page": "1", "why": "Bỏ dấu † giả: LaTeXML gắn ghi chú đơn vị của cả nhóm vào Li Shen; PDF trang 1 không có dấu † ở tên tác giả"},
     {"find": "Enhua Wu\n\n###### Abstract", "replace": "Enhua Wu\n\nORCID iD ghi cạnh tên tác giả ở trang 1 của PDF: Jie Hu 0000-0002-5150-1003; Li Shen 0000-0002-2283-4976; Samuel Albanie 0000-0001-9736-5134; Gang Sun 0000-0001-6913-6799; Enhua Wu 0000-0002-2174-1428. Đơn vị công tác của các tác giả: xem chú thích.[^aff]\n\n###### Abstract", "count": 1, "page": "1", "why": "Khôi phục ORCID iD ở dòng tác giả trang 1 của PDF (HTML không có) và gắn tham chiếu tới chú thích đơn vị"},
@@ -98,6 +110,23 @@
     {"find": "|  |  |  |  |  |\n| --- | --- | --- | --- | --- |\n| backbone | input crop. | mIoU | #param. | FLOPs |\n| ImageNet-1K pre-trained | | | | |\n| $\\mathbf{\\circ}$ Swin-T | $512^{2}$ | 45.8 | 60M | 945G |\n| $\\bullet$ ConvNeXt-T | $512^{2}$ | 46.7 | 60M | 939G |\n| $\\mathbf{\\circ}$ Swin-S | $512^{2}$ | 49.5 | 81M | 1038G |\n| $\\bullet$ ConvNeXt-S | $512^{2}$ | 49.6 | 82M | 1027G |\n| $\\mathbf{\\circ}$ Swin-B | $512^{2}$ | 49.7 | 121M | 1188G |\n| $\\bullet$ ConvNeXt-B | $512^{2}$ | 49.9 | 122M | 1170G |\n| ImageNet-22K pre-trained | | | |  |\n| $\\mathbf{\\circ}$ Swin-B‡ | $640^{2}$ | 51.7 | 121M | 1841G |\n| $\\bullet$ ConvNeXt-B‡ | $640^{2}$ | 53.1 | 122M | 1828G |\n| $\\mathbf{\\circ}$ Swin-L‡ | $640^{2}$ | 53.5 | 234M | 2468G |\n| $\\bullet$ ConvNeXt-L‡ | $640^{2}$ | 53.7 | 235M | 2458G |\n| $\\bullet$ ConvNeXt-XL‡ | $640^{2}$ | 54.0 | 391M | 3335G |", "replace": "| backbone | input crop. | mIoU | #param. | FLOPs |\n| --- | --- | --- | --- | --- |\n| ImageNet-1K pre-trained | | | | |\n| $\\mathbf{\\circ}$ Swin-T | $512^{2}$ | 45.8 | 60M | 945G |\n| $\\bullet$ ConvNeXt-T | $512^{2}$ | **46.7** | 60M | 939G |\n| $\\mathbf{\\circ}$ Swin-S | $512^{2}$ | 49.5 | 81M | 1038G |\n| $\\bullet$ ConvNeXt-S | $512^{2}$ | **49.6** | 82M | 1027G |\n| $\\mathbf{\\circ}$ Swin-B | $512^{2}$ | 49.7 | 121M | 1188G |\n| $\\bullet$ ConvNeXt-B | $512^{2}$ | **49.9** | 122M | 1170G |\n| ImageNet-22K pre-trained | | | |  |\n| $\\mathbf{\\circ}$ Swin-B‡ | $640^{2}$ | 51.7 | 121M | 1841G |\n| $\\bullet$ ConvNeXt-B‡ | $640^{2}$ | **53.1** | 122M | 1828G |\n| $\\mathbf{\\circ}$ Swin-L‡ | $640^{2}$ | 53.5 | 234M | 2468G |\n| $\\bullet$ ConvNeXt-L‡ | $640^{2}$ | **53.7** | 235M | 2458G |\n| $\\bullet$ ConvNeXt-XL‡ | $640^{2}$ | **54.0** | 391M | 3335G |", "count": 1, "page": "8", "why": "Khôi phục header và cột mIoU in đậm của ConvNeXt trong Table 4"}
   ],
   "html_pdf_figure_crops": {
+    "vit": {
+      "pdf_sha256": "8ce7b83971a14508ca711a27c875c9b6914c4f6767cf3150fb1ca6c07aa056d6",
+      "figures": {
+        "fig-02.svg": {
+          "page": 6,
+          "rect": [110, 281, 500, 374],
+          "dpi": 240,
+          "why": "SVG HTML mất nhãn nhóm ở trục ngang và không giữ đúng đường chân biểu đồ"
+        },
+        "fig-04.png": {
+          "page": 7,
+          "rect": [306, 84, 496, 213],
+          "dpi": 240,
+          "why": "PNG HTML không cùng đồ thị: thiếu ViT-L/16, thang trục và đường kết quả khác PDF"
+        }
+      }
+    },
     "convnext": {
       "pdf_sha256": "1fde2340370d0eb8045bda97fc94da7adb2a7abe8e6ded1a473d22475b945e1a",
       "figures": {
