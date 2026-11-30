@@ -107,6 +107,13 @@ priority: low
 related_papers: P1.1
 notes: FACT: bảng cấu hình huấn luyện của bản viết lại giữ nguyên lưu ý paper không nói rõ loss đã dùng để báo kết quả MNIST. Chỉ đóng nếu có nguồn chính thức khác.
 
+### Q-016 — Cổng A của Session 1 paper-vlm: khôi phục sai lệch LaTeXML
+
+status: open (2026-11-30)
+priority: high
+related_papers: V1.2–V1.7
+notes: FACT: DINO lệch số trích dẫn/phụ lục và mất dòng pseudocode; iBOT trỏ nhầm bảng/hình; DINOv2 và Registers mất dấu đánh dấu kết quả; ADE20K mất ánh xạ tác giả–cơ quan và nhóm cột; DINOv3 tách Bảng 9 mất tên model và trỏ nhầm Bảng 8. Vị trí PDF/dòng Markdown, phạm vi chưa kiểm và SHA-256 ở mục cổng A của từng `.research.md` trong `../paper-vlm/results/01-foundations-patch-features/`. Không dùng bản đang bị chặn cho Research.
+
 ## Comparison questions
 
 ### Q-011 — Những thành phần nào của LeNet-5 được giữ / thay thế trong AlexNet?

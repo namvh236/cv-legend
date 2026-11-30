@@ -40,3 +40,8 @@
 - Renderer chỉ nhận công thức `$$ … $$` trên một dòng và không hỗ trợ `\tfrac`, `\Bigl`, `\sqrt3`, `\frac1P` (mathtext); viết `\sqrt{3}`, `\frac{1}{P}`, `\left … \right`.
 - Sub-agent (2026-11-06): agent mặc định `task` lỗi API key hết hạn; `scout` (chỉ đọc) và `reviewer` (đọc và sửa file) chạy được.
 - Header guide dùng title gốc trong PDF khi khác `papers.md` (Q-006).
+
+## Paper-vlm — Session 1 (tracker riêng)
+
+- **FACT:** Đã tạo 7 bản `paper.md` theo thứ tự đọc. Chỉ ViT qua cổng A; không mở Research/Editorial theo phạm vi lần này. Bằng chứng tại `../paper-vlm/results/01-foundations-patch-features/<slug>/<slug>.research.md`.
+- **Blocker:** V1.2–V1.7 còn sai lệch trích xuất; xem Q-016 và tracker `../paper-vlm/plan.md`. Khi mở lại, xử lý lần lượt từ DINO và đối chiếu lại với PDF trước khi dùng Markdown làm nguồn Research. Không thay đổi công việc của backlog chính.

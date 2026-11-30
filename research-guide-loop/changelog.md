@@ -310,6 +310,10 @@
 - FACT: lint 0 lỗi cả ba, các cảnh báo có lý do trong từng báo cáo. Đã xem đủ 14/16/18 trang và đối chiếu 6.969/7.390/9.773 token văn bản. Ba PDF tiếng Việt trong `final_result` khớp từng byte với bản build; ba PDF gốc không đổi.
 - FACT: đợt viết lại Section 1 theo DEC-030/033 đạt 14/14; quay lại P3.7 Transformer-XL.
 
+## 2026-11-30 — Trích xuất và kiểm cổng A Session 1 paper-vlm
+
+- FACT: sinh 7 bản Markdown nguồn; ViT qua cổng A sau khi sửa tham chiếu và phục hồi hai đồ thị từ PDF. V1.2–V1.7 chưa qua vì có sai lệch xác định được; bằng chứng lưu theo từng paper (Q-016). Không viết hay build bản giải thích.
+
 ## 2026-11-30 — Viết lại R-CNN, Fast R-CNN và Faster R-CNN
 
 - FACT: P2.1–P2.3 dùng chung ví dụ chú chó để lần theo ba thay đổi: đọc từng vùng, dùng chung bản đồ đặc trưng, rồi tạo vùng ngay trên bản đồ đó. Kiểm dạy lại đạt; cổng A giữ hiệu lực với nguồn/trích xuất đã chốt, cổng B đối chiếu phần viết lại với PDF nguồn và truy vết nội dung giữ nguyên.
