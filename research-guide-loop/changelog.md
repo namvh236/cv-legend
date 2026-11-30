@@ -288,3 +288,8 @@
 
 - FACT: P1.6 qua kiểm dạy lại và hai cổng nguồn. Khôi phục hai thuật toán và tham chiếu đường accuracy bị sai trong LaTeXML; giữ rõ các kích thước mâu thuẫn trong phụ lục Inception.
 - FACT: lint 0 lỗi/0 cảnh báo, đã xem đủ 9 trang. Bàn giao `6-BatchNorm.pdf`; bản gốc không đổi. Bảy paper P1.1–P1.7 đã qua workflow DEC-030/033.
+
+## 2026-11-30 — Viết lại lời văn ResNeXt, SENet và MobileNets
+
+- FACT: biên tập Markdown của P1.9–P1.11 theo DEC-033, dùng ví dụ cụ thể trước thuật ngữ và tách lớp nền khỏi phân tích. Ghi lượt tự kiểm dạy lại trong từng research file; giữ số liệu, công thức khối và hình.
+- FACT: theo phạm vi người dùng yêu cầu, không kiểm lại bản trích xuất (cổng A) hay làm lại Research, không xác nhận cổng B. Không cập nhật lint, PDF hoặc trạng thái bàn giao cũ.
