@@ -15,9 +15,9 @@
 | P1.6 | Batch Normalization | `../results/01-cnn-deeplearning/batch-normalization/batch-normalization.md` | 2026-11-25 (viết lại) |
 | P1.7 | Dropout | `../results/01-cnn-deeplearning/dropout/dropout.md` | 2026-11-25 (viết lại) |
 | P1.8 | Densely Connected Convolutional Networks (DenseNet) | `../results/01-cnn-deeplearning/densenet/densenet.md` | 2026-11-06 |
-| P1.9 | Aggregated Residual Transformations (ResNeXt) | `../results/01-cnn-deeplearning/resnext/resnext.md` | 2026-11-06 |
-| P1.10 | Squeeze-and-Excitation Networks (SENet) | `../results/01-cnn-deeplearning/senet/senet.md` | 2026-11-06 |
-| P1.11 | MobileNets | `../results/01-cnn-deeplearning/mobilenets/mobilenets.md` | 2026-11-06 |
+| P1.9 | Aggregated Residual Transformations (ResNeXt) | `../results/01-cnn-deeplearning/resnext/resnext.md` | 2026-11-30 (viết lại) |
+| P1.10 | Squeeze-and-Excitation Networks (SENet) | `../results/01-cnn-deeplearning/senet/senet.md` | 2026-11-30 (viết lại) |
+| P1.11 | MobileNets | `../results/01-cnn-deeplearning/mobilenets/mobilenets.md` | 2026-11-30 (viết lại) |
 | P1.12 | MobileNetV2 | `../results/01-cnn-deeplearning/mobilenetv2/mobilenetv2.md` | 2026-11-06 |
 | P1.13 | EfficientNet | `../results/01-cnn-deeplearning/efficientnet/efficientnet.md` | 2026-11-06 |
 | P1.14 | A ConvNet for the 2020s (ConvNeXt) | `../results/01-cnn-deeplearning/convnext/convnext.md` | 2026-11-06 |
@@ -48,6 +48,9 @@
 - FACT — ResNet: trên ImageNet validation, 10 crop, plain-34 đạt 28,54% top-1 error, ResNet-34 A đạt 25,03% với cùng số tham số. Đường học cho thấy đối chứng plain sâu hơn có lỗi huấn luyện cao hơn; phép thử không xác định nguyên nhân đầy đủ. Nguồn: `../results/01-cnn-deeplearning/resnet/resnet.research.md`, Fig 4 và Table 2 PDF.
 - FACT — Batch Normalization: trên ImageNet validation một crop, Inception cần 31,0 triệu bước để đạt 72,2% top-1; chỉ thêm BN còn 13,3 triệu. Mức 2,1 triệu của BN-x5 còn đổi learning rate và cách tập; không quy riêng cho BN hoặc đổi số bước thành thời gian. Nguồn: `../results/01-cnn-deeplearning/batch-normalization/batch-normalization.research.md`, §4.2 và Figure 3 PDF.
 - FACT — Dropout: với cùng kiến trúc ReLU trên MNIST, thêm dropout vào max-norm giảm lỗi test từ 1,35% xuống 1,05%; các siêu tham số được chọn theo từng phương pháp. Phép chia tỷ lệ lúc dự đoán khớp kỳ vọng tại tổng tuyến tính khi cố định activation đầu vào; phép thử MNIST chỉ ủng hộ xấp xỉ ensemble, không chứng minh đẳng thức cho cả network. Nguồn: `../results/01-cnn-deeplearning/dropout/dropout.research.md`, PDF Fig 2/11 và Table 9.
+- FACT — ResNeXt: trên ImageNet-1K validation một crop 224×224, ResNeXt-50 32×4d đạt lỗi top-1 22,2% so với ResNet-50 23,9%, với FLOPs gần nhau. Phép thử đổi cả số nhánh lẫn độ rộng từng nhánh. Nguồn: `../results/01-cnn-deeplearning/resnext/resnext.research.md`, Table 2–3 PDF.
+- FACT — SENet: thêm SE vào ResNet-50 tăng khoảng 0,26% GFLOPs cho ảnh 224×224, nhưng một lượt thuận/ngược trên 8 Titan X với minibatch 256 ảnh tăng từ 190 lên 209 ms. Đây là hai đại lượng khác nhau. Nguồn: `../results/01-cnn-deeplearning/senet/senet.research.md`, §4 PDF.
+- FACT — MobileNets: phép thử ImageNet đổi convolution chuẩn sang depthwise separable giảm từ 4.866 xuống 569 triệu phép nhân-cộng, độ chính xác báo cáo từ 71,7% xuống 70,6%. Bài báo không định nghĩa cột ImageNet Accuracy và không đo độ trễ trên thiết bị. Nguồn: `../results/01-cnn-deeplearning/mobilenets/mobilenets.research.md`, Table 4 PDF.
 
 - FACT — R-CNN: trên VOC 2007 test, T-Net fine-tuned dùng fc7 đạt 54,2% mAP, thêm hồi quy khung đạt 58,5%. Bản giải thích phân biệt mức tăng 8,0 điểm khi so tầng tốt nhất trước/sau fine-tuning với 9,5 điểm khi giữ fc7 cố định. Nguồn và phép tính: `../results/02-object-detection-segmentation/r-cnn/r-cnn.research.md`, Tables 2–3 của nguồn.
 - FACT — Fast R-CNN: với VGG16 trên VOC07 test, multi-task loss đạt 66,9% mAP so với 64,0% khi học phân loại rồi thêm hồi quy; cùng phép thử một tỉ lệ, Fast R-CNN rút thời gian mạng từ 47,0 xuống 0,32 giây/ảnh so với R-CNN. Thời gian của Fast R-CNN chưa tính tạo proposal; ranh giới đo của baseline không được nguồn nêu rõ. Chi tiết: `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.research.md`, Tables 1 và 6 của nguồn.

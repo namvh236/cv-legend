@@ -293,3 +293,9 @@
 
 - FACT: biên tập Markdown của P1.9–P1.11 theo DEC-033, dùng ví dụ cụ thể trước thuật ngữ và tách lớp nền khỏi phân tích. Ghi lượt tự kiểm dạy lại trong từng research file; giữ số liệu, công thức khối và hình.
 - FACT: theo phạm vi người dùng yêu cầu, không kiểm lại bản trích xuất (cổng A) hay làm lại Research, không xác nhận cổng B. Không cập nhật lint, PDF hoặc trạng thái bàn giao cũ.
+
+## 2026-11-30 — Xác nhận cổng A/B và bàn giao lại P1.9–P1.11
+
+- FACT: đối chiếu ResNeXt, SENet, MobileNets với các PDF gốc, ghi bằng chứng và SHA-256 ở từng research. Tái sinh HTML 3 ok/0 failed: 16/7/3 errata cho tác giả, ô ghép, nhấn mạnh và cấu trúc bảng; toàn bộ hình trích không đổi byte.
+- FACT: kiểm dạy lại và cổng B đều đạt. Tách thời gian chạy khỏi FLOPs, đúng phạm vi crop và baseline; giới hạn kết luận về excitation ở SENet; tách số paper khỏi số tính lại và giữ chỗ nguồn mâu thuẫn ở MobileNets.
+- FACT: lint 0 lỗi cả ba, các cảnh báo có lý do trong từng báo cáo. Đã xem 12/12/13 trang theo thứ tự P1.9–P1.11 và đối chiếu 5.674/6.338/6.707 token văn bản. Thay ba PDF giải thích trong `final_result` bằng bản mới; từng file khớp byte bản build, ba PDF gốc không đổi.
