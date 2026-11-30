@@ -309,3 +309,8 @@
 - FACT: P1.12–P1.14 đã qua hai cổng nguồn và kiểm dạy lại. Khôi phục ký hiệu/cross-reference MobileNetV2, dòng công bố và nhấn mạnh trong bảng EfficientNet, tác giả/bảng/số mũ và ảnh lộ trình ConvNeXt từ PDF gốc đã chốt SHA-256.
 - FACT: lint 0 lỗi cả ba, các cảnh báo có lý do trong từng báo cáo. Đã xem đủ 14/16/18 trang và đối chiếu 6.969/7.390/9.773 token văn bản. Ba PDF tiếng Việt trong `final_result` khớp từng byte với bản build; ba PDF gốc không đổi.
 - FACT: đợt viết lại Section 1 theo DEC-030/033 đạt 14/14; quay lại P3.7 Transformer-XL.
+
+## 2026-11-30 — Viết lại R-CNN, Fast R-CNN và Faster R-CNN
+
+- FACT: P2.1–P2.3 dùng chung ví dụ chú chó để lần theo ba thay đổi: đọc từng vùng, dùng chung bản đồ đặc trưng, rồi tạo vùng ngay trên bản đồ đó. Kiểm dạy lại đạt; cổng A giữ hiệu lực với nguồn/trích xuất đã chốt, cổng B đối chiếu phần viết lại với PDF nguồn và truy vết nội dung giữ nguyên.
+- FACT: lint 0 lỗi cả ba, cảnh báo 3/11/7 có lý do. Đã xem đủ 11/14/14 trang; PDF giải thích bàn giao khớp bản build, ba PDF gốc không đổi. Lô tiếp theo của đợt viết lại nhóm 02 bắt đầu ở P2.4 YOLO.
