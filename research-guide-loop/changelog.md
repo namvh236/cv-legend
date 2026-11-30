@@ -299,3 +299,7 @@
 - FACT: đối chiếu ResNeXt, SENet, MobileNets với các PDF gốc, ghi bằng chứng và SHA-256 ở từng research. Tái sinh HTML 3 ok/0 failed: 16/7/3 errata cho tác giả, ô ghép, nhấn mạnh và cấu trúc bảng; toàn bộ hình trích không đổi byte.
 - FACT: kiểm dạy lại và cổng B đều đạt. Tách thời gian chạy khỏi FLOPs, đúng phạm vi crop và baseline; giới hạn kết luận về excitation ở SENet; tách số paper khỏi số tính lại và giữ chỗ nguồn mâu thuẫn ở MobileNets.
 - FACT: lint 0 lỗi cả ba, các cảnh báo có lý do trong từng báo cáo. Đã xem 12/12/13 trang theo thứ tự P1.9–P1.11 và đối chiếu 5.674/6.338/6.707 token văn bản. Thay ba PDF giải thích trong `final_result` bằng bản mới; từng file khớp byte bản build, ba PDF gốc không đổi.
+
+## 2026-11-30 — Đồng bộ tracker DenseNet
+
+- FACT: ghi nhận bản P1.8 viết lại ngày 2026-11-25: cổng A/B và kiểm dạy lại đạt, lint 0 lỗi/2 cảnh báo có lý do, đã xem đủ 12 trang. Đối chiếu SHA-256 xác nhận PDF bàn giao trùng bản build; không thay PDF.
