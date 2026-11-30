@@ -413,6 +413,34 @@ def _archive_images(folder: Path, slug: str) -> dict[str, bytes]:
     return images
 
 
+def _restore_html_figures(pdf: Path, figdir: Path, slug: str, md: str) -> tuple[str, list[str]]:
+    spec = _read_errata().get("html_pdf_figure_crops", {}).get(slug)
+    if spec is None:
+        return md, []
+    if not pdf.is_file() or hashlib.sha256(pdf.read_bytes()).hexdigest() != spec["pdf_sha256"]:
+        raise RuntimeError(f"{pdf}: source PDF SHA-256 differs from verified figure crops")
+
+    notes = []
+    with pymupdf.open(pdf) as doc:
+        for name, crop in spec["figures"].items():
+            ref = f"(figures/{name})"
+            pno = crop["page"]
+            rect = pymupdf.Rect(crop["rect"])
+            if md.count(ref) != 1 or rect.is_empty or not 1 <= pno <= len(doc):
+                raise RuntimeError(f"{slug}: invalid or unmatched HTML figure crop for {name}")
+            page = doc[pno - 1]
+            if not page.rect.contains(rect):
+                raise RuntimeError(f"{slug}: HTML figure crop for {name} is outside page {pno}")
+            old = figdir / name
+            new = old.with_suffix(".png")
+            write_atomic(new, page.get_pixmap(dpi=crop["dpi"], clip=rect).tobytes("png"))
+            if old != new:
+                old.unlink(missing_ok=True)
+            md = md.replace(ref, f"(figures/{new.name})")
+            notes.append(f"Đã giữ {new.name} theo ảnh cắt trang {pno} của PDF: {crop['why']}.")
+    return md, notes
+
+
 def pdf_to_md(pdf: Path, figdir: Path, slug: str) -> tuple[str, list[str]]:
     """pymupdf4llm layout → Markdown. Figures = page crops of the layout's picture boxes, grouped by
     their 'Fig./Table N' caption, so multi-part and vector figures come out whole and with labels.
@@ -633,6 +661,9 @@ def convert(t: dict, engine: str, force: bool) -> str:
         md, warnings = pdf_to_md(pdf, figdir, t["slug"])
         warnings, used = fallback + warnings, f"pdf (pymupdf4llm {pymupdf4llm.__version__})"
     md = drop_references(md)
+    if used.startswith("html"):
+        md, notes = _restore_html_figures(pdf, figdir, t["slug"], md)
+        warnings.extend(notes)
     md, notes = apply_errata(t["slug"], md)
     warnings = warnings + notes + check_output(md, figdir)
 
