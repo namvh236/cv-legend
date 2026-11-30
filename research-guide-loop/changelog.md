@@ -314,3 +314,8 @@
 
 - FACT: P2.1–P2.3 dùng chung ví dụ chú chó để lần theo ba thay đổi: đọc từng vùng, dùng chung bản đồ đặc trưng, rồi tạo vùng ngay trên bản đồ đó. Kiểm dạy lại đạt; cổng A giữ hiệu lực với nguồn/trích xuất đã chốt, cổng B đối chiếu phần viết lại với PDF nguồn và truy vết nội dung giữ nguyên.
 - FACT: lint 0 lỗi cả ba, cảnh báo 3/11/7 có lý do. Đã xem đủ 11/14/14 trang; PDF giải thích bàn giao khớp bản build, ba PDF gốc không đổi. Lô tiếp theo của đợt viết lại nhóm 02 bắt đầu ở P2.4 YOLO.
+
+## 2026-11-30 — Thống nhất thuật ngữ bounding box ở P2.1–P2.3
+
+- FACT: theo phản hồi người dùng, dùng `bounding box`, giải thích bằng hình chữ nhật bao quanh vật thể ở lần đầu; giữ `proposal` và `anchor` là hai khái niệm riêng. Cập nhật cả nhãn trục hình anchor tự vẽ; không đổi số liệu, công thức hay hình gốc.
+- FACT: kiểm dạy lại và kiểm lại cổng B đạt; lint 0 lỗi; đã xem đủ 11/14/14 trang và thay ba PDF bàn giao. Các PDF nguồn không đổi.
