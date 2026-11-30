@@ -19,7 +19,7 @@
 | --- | --- | --- | --- |
 | Phase 0 | Bootstrap project context (overview, plan, working, results, decisions, questions, changelog, guide) | completed | Các file tồn tại; `changelog.md` 2026-10-06 |
 | M1 | Guide đầu tiên (P1.1) hoàn thành theo chuẩn `prompt.md` mới (DEC-015) → kiểm chứng workflow trong `guide.md` end-to-end | completed | P1.1 và cả Section 1 được duyệt 2026-11-06 |
-| Phase 1–20 | Xử lý lần lượt Section 1 → 20 của `papers.md` | in_progress | Section 1: 14/14; Section 2: 11/11; Section 3: 6/9, tiếp theo P3.7. Milestone = mỗi section hoàn thành toàn bộ papers |
+| Phase 1–20 | Xử lý lần lượt Section 1 → 20 của `papers.md` | in_progress | Section 1: 14/14 đã viết lại theo DEC-030/033; Section 2: 11/11; Section 3: 6/9, tiếp theo P3.7. Milestone = mỗi section hoàn thành toàn bộ papers |
 | Final | 134 folder guide duy nhất trong `results/` (135 entry, P7.4 = P18.1) | planned | — |
 
 ## Thứ tự xử lý
@@ -64,9 +64,9 @@ Output path: `../results/<NN-group>/<slug>/` (`<slug>.research.md`, `<slug>.md` 
 | P1.9 | [ResNeXt: Aggregated Residual Transformations for Deep Neural Networks](https://arxiv.org/pdf/1611.05431) | `resnext` | completed | 2026-11-30: cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/12 cảnh báo có lý do; đã xem đủ PDF 12 trang, thay `final_result/paper_explain/01-cnn-deeplearning/9-ResNeXt.pdf` |
 | P1.10 | [Squeeze-and-Excitation Networks (SENet)](https://arxiv.org/pdf/1709.01507) | `senet` | completed | 2026-11-30: cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/12 cảnh báo có lý do; đã xem đủ PDF 12 trang, thay `final_result/paper_explain/01-cnn-deeplearning/11-SENet.pdf` |
 | P1.11 | [MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications](https://arxiv.org/pdf/1704.04861) | `mobilenets` | completed | 2026-11-30: cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/29 cảnh báo có lý do; đã xem đủ PDF 13 trang, thay `final_result/paper_explain/01-cnn-deeplearning/10-MobileNet.pdf` |
-| P1.12 | [MobileNetV2: Inverted Residuals and Linear Bottlenecks](https://arxiv.org/pdf/1801.04381) | `mobilenetv2` | completed | Duyệt 2026-11-06 sau review độ dễ hiểu (DEC-026): `<slug>.md` + `.pdf` (11 trang), lint 0 error; `final_result/paper_explain/01-cnn-deeplearning/12-MobileNetV2.pdf` |
-| P1.13 | [EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks](https://arxiv.org/pdf/1905.11946) | `efficientnet` | completed | Duyệt 2026-11-06 sau review độ dễ hiểu (DEC-026): `<slug>.md` + `.pdf` (12 trang), lint 0 error; `final_result/paper_explain/01-cnn-deeplearning/13-EfficientNet.pdf` |
-| P1.14 | [A ConvNet for the 2020s (ConvNeXt)](https://arxiv.org/pdf/2201.03545) | `convnext` | completed | Duyệt 2026-11-06 (DEC-026); biên tập đọc độc lập 2026-11-10 (DEC-028), PDF 13 trang, lint 0 error; `final_result/paper_explain/01-cnn-deeplearning/14-ConvNeXt.pdf` |
+| P1.12 | [MobileNetV2: Inverted Residuals and Linear Bottlenecks](https://arxiv.org/pdf/1801.04381) | `mobilenetv2` | completed | Viết lại 2026-11-30 (DEC-030/033): cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/31 cảnh báo có lý do; đã xem đủ PDF 14 trang; `final_result/paper_explain/01-cnn-deeplearning/12-MobileNetV2.pdf` |
+| P1.13 | [EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks](https://arxiv.org/pdf/1905.11946) | `efficientnet` | completed | Viết lại 2026-11-30 (DEC-030/033): cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/11 cảnh báo có lý do; đã xem đủ PDF 16 trang; `final_result/paper_explain/01-cnn-deeplearning/13-EfficientNet.pdf` |
+| P1.14 | [A ConvNet for the 2020s (ConvNeXt)](https://arxiv.org/pdf/2201.03545) | `convnext` | completed | Viết lại 2026-11-30 (DEC-030/033): cổng A/B và kiểm dạy lại đạt; phục hồi bảng, số mũ và hình lộ trình; lint 0 lỗi/32 cảnh báo có lý do; đã xem đủ PDF 18 trang; `final_result/paper_explain/01-cnn-deeplearning/14-ConvNeXt.pdf` |
 
 ### Section 2. Object Detection & Segmentation — 2014 → 2023
 

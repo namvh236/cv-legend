@@ -18,9 +18,9 @@
 | P1.9 | Aggregated Residual Transformations (ResNeXt) | `../results/01-cnn-deeplearning/resnext/resnext.md` | 2026-11-30 (viết lại) |
 | P1.10 | Squeeze-and-Excitation Networks (SENet) | `../results/01-cnn-deeplearning/senet/senet.md` | 2026-11-30 (viết lại) |
 | P1.11 | MobileNets | `../results/01-cnn-deeplearning/mobilenets/mobilenets.md` | 2026-11-30 (viết lại) |
-| P1.12 | MobileNetV2 | `../results/01-cnn-deeplearning/mobilenetv2/mobilenetv2.md` | 2026-11-06 |
-| P1.13 | EfficientNet | `../results/01-cnn-deeplearning/efficientnet/efficientnet.md` | 2026-11-06 |
-| P1.14 | A ConvNet for the 2020s (ConvNeXt) | `../results/01-cnn-deeplearning/convnext/convnext.md` | 2026-11-06 |
+| P1.12 | MobileNetV2 | `../results/01-cnn-deeplearning/mobilenetv2/mobilenetv2.md` | 2026-11-30 (viết lại) |
+| P1.13 | EfficientNet | `../results/01-cnn-deeplearning/efficientnet/efficientnet.md` | 2026-11-30 (viết lại) |
+| P1.14 | A ConvNet for the 2020s (ConvNeXt) | `../results/01-cnn-deeplearning/convnext/convnext.md` | 2026-11-30 (viết lại) |
 | P2.1 | Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation (R-CNN) | `../results/02-object-detection-segmentation/r-cnn/r-cnn.md` | 2026-11-13 |
 | P2.2 | Fast R-CNN | `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.md` | 2026-11-13 |
 | P2.3 | Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks | `../results/02-object-detection-segmentation/faster-r-cnn/faster-r-cnn.md` | 2026-11-13 |
@@ -52,6 +52,9 @@
 - FACT — ResNeXt: trên ImageNet-1K validation một crop 224×224, ResNeXt-50 32×4d đạt lỗi top-1 22,2% so với ResNet-50 23,9%, với FLOPs gần nhau. Phép thử đổi cả số nhánh lẫn độ rộng từng nhánh. Nguồn: `../results/01-cnn-deeplearning/resnext/resnext.research.md`, Table 2–3 PDF.
 - FACT — SENet: thêm SE vào ResNet-50 tăng khoảng 0,26% GFLOPs cho ảnh 224×224, nhưng một lượt thuận/ngược trên 8 Titan X với minibatch 256 ảnh tăng từ 190 lên 209 ms. Đây là hai đại lượng khác nhau. Nguồn: `../results/01-cnn-deeplearning/senet/senet.research.md`, §4 PDF.
 - FACT — MobileNets: phép thử ImageNet đổi convolution chuẩn sang depthwise separable giảm từ 4.866 xuống 569 triệu phép nhân-cộng, độ chính xác báo cáo từ 71,7% xuống 70,6%. Bài báo không định nghĩa cột ImageNet Accuracy và không đo độ trễ trên thiết bị. Nguồn: `../results/01-cnn-deeplearning/mobilenets/mobilenets.research.md`, Table 4 PDF.
+- FACT — MobileNetV2: bản hệ số rộng 1,4 và MobileNetV1 có MAdd gần nhau (585M và 575M), nhưng chạy mất 143 và 113 ms trên một lõi lớn của Pixel 1 với TF-Lite. Ít phép tính không tự bảo đảm ít thời gian chạy. Nguồn: `../results/01-cnn-deeplearning/mobilenetv2/mobilenetv2.research.md`, Table 4 PDF.
+- FACT — EfficientNet: so với kết quả tốt nhất paper liệt kê trên tám bộ chuyển giao, EfficientNet cao hơn ở ba, bằng ở hai và thấp hơn ở ba. Mức giảm tham số 9,6 lần là trung bình nhân trên năm hàng có cả hai số tham số, không phải trên tám hàng. Nguồn: `../results/01-cnn-deeplearning/efficientnet/efficientnet.research.md`, Table 5 PDF.
+- FACT — ConvNeXt: trong lộ trình từ ResNet-50, chỉ đổi công thức huấn luyện đã nâng top-1 ImageNet-1K từ 76,13% lên 78,82%, trong khi FLOPs giữ ở 4,09G. Kết quả 81,97% là điểm cuối chuỗi đổi kiến trúc, không phải kết quả huấn luyện đầy đủ có EMA. Nguồn: `../results/01-cnn-deeplearning/convnext/convnext.research.md`, Table 10 và phụ lục A.1 PDF.
 
 - FACT — R-CNN: trên VOC 2007 test, T-Net fine-tuned dùng fc7 đạt 54,2% mAP, thêm hồi quy khung đạt 58,5%. Bản giải thích phân biệt mức tăng 8,0 điểm khi so tầng tốt nhất trước/sau fine-tuning với 9,5 điểm khi giữ fc7 cố định. Nguồn và phép tính: `../results/02-object-detection-segmentation/r-cnn/r-cnn.research.md`, Tables 2–3 của nguồn.
 - FACT — Fast R-CNN: với VGG16 trên VOC07 test, multi-task loss đạt 66,9% mAP so với 64,0% khi học phân loại rồi thêm hồi quy; cùng phép thử một tỉ lệ, Fast R-CNN rút thời gian mạng từ 47,0 xuống 0,32 giây/ảnh so với R-CNN. Thời gian của Fast R-CNN chưa tính tạo proposal; ranh giới đo của baseline không được nguồn nêu rõ. Chi tiết: `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.research.md`, Tables 1 và 6 của nguồn.

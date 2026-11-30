@@ -303,3 +303,9 @@
 ## 2026-11-30 — Đồng bộ tracker DenseNet
 
 - FACT: ghi nhận bản P1.8 viết lại ngày 2026-11-25: cổng A/B và kiểm dạy lại đạt, lint 0 lỗi/2 cảnh báo có lý do, đã xem đủ 12 trang. Đối chiếu SHA-256 xác nhận PDF bàn giao trùng bản build; không thay PDF.
+
+## 2026-11-30 — Bàn giao lại MobileNetV2, EfficientNet và ConvNeXt
+
+- FACT: P1.12–P1.14 đã qua hai cổng nguồn và kiểm dạy lại. Khôi phục ký hiệu/cross-reference MobileNetV2, dòng công bố và nhấn mạnh trong bảng EfficientNet, tác giả/bảng/số mũ và ảnh lộ trình ConvNeXt từ PDF gốc đã chốt SHA-256.
+- FACT: lint 0 lỗi cả ba, các cảnh báo có lý do trong từng báo cáo. Đã xem đủ 14/16/18 trang và đối chiếu 6.969/7.390/9.773 token văn bản. Ba PDF tiếng Việt trong `final_result` khớp từng byte với bản build; ba PDF gốc không đổi.
+- FACT: đợt viết lại Section 1 theo DEC-030/033 đạt 14/14; quay lại P3.7 Transformer-XL.
