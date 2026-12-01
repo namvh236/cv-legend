@@ -35,9 +35,9 @@
 | P3.1 | Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau Attention) | `../results/03-attention-transformer-nlp/neural-machine-translation-by-jointly-learning-to-align-and-translate/neural-machine-translation-by-jointly-learning-to-align-and-translate.md` | 2026-12-01 (viết lại) |
 | P3.2 | Attention Is All You Need (Transformer) | `../results/03-attention-transformer-nlp/attention-is-all-you-need/attention-is-all-you-need.md` | 2026-12-01 (viết lại) |
 | P3.3 | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | `../results/03-attention-transformer-nlp/bert/bert.md` | 2026-12-01 (viết lại) |
-| P3.4 | Language Models are Unsupervised Multitask Learners (GPT-2) | `../results/03-attention-transformer-nlp/gpt-2/gpt-2.md` | 2026-11-25 |
-| P3.5 | Language Models are Few-Shot Learners (GPT-3) | `../results/03-attention-transformer-nlp/gpt-3/gpt-3.md` | 2026-11-25 |
-| P3.6 | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5) | `../results/03-attention-transformer-nlp/t5/t5.md` | 2026-11-25 |
+| P3.4 | Language Models are Unsupervised Multitask Learners (GPT-2) | `../results/03-attention-transformer-nlp/gpt-2/gpt-2.md` | 2026-12-01 (viết lại) |
+| P3.5 | Language Models are Few-Shot Learners (GPT-3) | `../results/03-attention-transformer-nlp/gpt-3/gpt-3.md` | 2026-12-01 (viết lại) |
+| P3.6 | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5) | `../results/03-attention-transformer-nlp/t5/t5.md` | 2026-12-01 (viết lại) |
 
 ## Insights đã xác nhận (cross-paper)
 

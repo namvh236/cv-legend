@@ -9,7 +9,7 @@
 - **DECISION:** Từ DEC-030, cổng A kiểm toàn bộ `paper.md` với nguồn trước Research; cổng B kiểm toàn bộ bản giải thích với nguồn trước lint/build. Quy tắc, bằng chứng và điều kiện đi tiếp ở `guide.md` §2.1–2.3; file cũ chưa có bằng chứng không được mặc nhiên coi là đã qua.
 - **FACT:** `papers/` đã tải đủ 134 paper. Đợt tạo lại Markdown ngày 2026-11-11 theo DEC-029 chạy 134 ok; Adam được khôi phục bản cũ theo rào chắn engine (Q-015). SAM dùng bản arXiv đầy đủ và engine html. Còn 7 paper dùng engine pdf; mọi công thức phải đối chiếu trang render. Chi tiết chất lượng nguồn và cảnh báo ở Evidence DEC-029.
 - **FACT:** `final_result/` đánh số theo năm xuất bản trong từng nhóm (DEC-032); giữ cùng số cho paper gốc và bản giải thích.
-- **Current focus:** Đã bàn giao lại P3.1–P3.3. P3.4 GPT-2, P3.5 GPT-3 và P3.6 T5 vẫn dùng bản đã giao trước; P3.7 Transformer-XL đứng đầu backlog chưa xuất bản.
+- **Current focus:** Đã bàn giao lại toàn bộ 6 bài đã xuất bản của nhóm 03 (P3.1–P3.6). P3.7 Transformer-XL đứng đầu backlog chưa xuất bản.
 
 ## Current task
 

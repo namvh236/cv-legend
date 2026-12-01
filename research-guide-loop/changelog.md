@@ -347,3 +347,8 @@
 
 - FACT: P3.1 theo cụm “European Economic Area” để thấy bước sinh đổi chỗ đọc; P3.2 theo câu dịch mèo ăn cá để tách encoder self-attention, masked decoder self-attention và cross-attention; P3.3 theo cặp câu đi cửa hàng mua sữa để tách đoán token bị che, nhận biết câu liền sau và fine-tuning. Cả ba đạt kiểm dạy lại và cổng A/B.
 - FACT: lint 0 lỗi, lần lượt 0/8/5 cảnh báo có lý do. Đã xem đủ 11/15/15 trang. Ba PDF giải thích bàn giao khớp bản build từng byte, ba PDF gốc không đổi.
+
+## 2026-12-01 — Viết lại GPT-2, GPT-3 và T5
+
+- FACT: GPT-2 theo một mẩu tin thư viện để tách tác động của cue khỏi cập nhật trọng số; GPT-3 theo ba prompt dịch `cheese` để phân biệt ví dụ trong ngữ cảnh với huấn luyện; T5 theo một câu bị che đoạn để nối sentinel, task prefix và chuyển giao, đồng thời tách thí nghiệm khảo sát khỏi công thức cuối. Cả ba đạt kiểm dạy lại và cổng A/B.
+- FACT: lint 0 lỗi, mỗi bài 1 cảnh báo có lý do. Đã xem đủ 10/17/18 trang; ba PDF giải thích bàn giao khớp bản build từng byte, PDF gốc không đổi. Đã viết lại cả 6 bài đã bàn giao của nhóm 03.
