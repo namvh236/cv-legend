@@ -9,11 +9,11 @@
 - **DECISION:** Từ DEC-030, cổng A kiểm toàn bộ `paper.md` với nguồn trước Research; cổng B kiểm toàn bộ bản giải thích với nguồn trước lint/build. Quy tắc, bằng chứng và điều kiện đi tiếp ở `guide.md` §2.1–2.3; file cũ chưa có bằng chứng không được mặc nhiên coi là đã qua.
 - **FACT:** `papers/` đã tải đủ 134 paper. Đợt tạo lại Markdown ngày 2026-11-11 theo DEC-029 chạy 134 ok; Adam được khôi phục bản cũ theo rào chắn engine (Q-015). SAM dùng bản arXiv đầy đủ và engine html. Còn 7 paper dùng engine pdf; mọi công thức phải đối chiếu trang render. Chi tiết chất lượng nguồn và cảnh báo ở Evidence DEC-029.
 - **FACT:** `final_result/` đánh số theo năm xuất bản trong từng nhóm (DEC-032); giữ cùng số cho paper gốc và bản giải thích.
-- **Current focus:** Đã bàn giao lại lô RetinaNet, Mask R-CNN và DeepLabv3+. P3.7 Transformer-XL vẫn đứng đầu backlog chưa xuất bản.
+- **Current focus:** Đã bàn giao lại DETR và Segment Anything, khép đợt viết lại nhóm 02. P3.7 Transformer-XL đứng đầu backlog chưa xuất bản.
 
 ## Current task
 
-- TODO: Nếu tiếp tục viết lại nhóm 02, còn P2.10 DETR và P2.11 Segment Anything. Không tự mở các bản đã giao ngoài lô được yêu cầu.
+- TODO: Tiếp tục P3.7 Transformer-XL khi mở bài kế tiếp. Không tự mở lại các bản đã giao.
 
 ## Paper kế tiếp sau Transformer-XL
 

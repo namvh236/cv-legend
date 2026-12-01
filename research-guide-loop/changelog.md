@@ -337,3 +337,8 @@
 
 - FACT: RetinaNet theo xe đạp bị che để phân biệt mất cân bằng nhãn với tổng loss nền dễ; Mask R-CNN theo hai người chồng nhau để tách bounding box, RoIAlign và mask riêng; DeepLabv3+ theo chân ngựa trước hàng rào để tách ngữ cảnh rộng, độ mịn của lưới và phục hồi biên. Ba bài qua kiểm dạy lại và cổng A/B.
 - FACT: lint 0 lỗi; lần lượt 1/11/5 cảnh báo có lý do. Đã xem đủ 10/16/15 trang. Ba PDF giải thích bàn giao khớp bản build từng byte, ba PDF gốc không đổi. Nhóm 02 đã viết lại 9/11 bài, còn DETR và Segment Anything.
+
+## 2026-12-01 — Viết lại DETR và Segment Anything, khép nhóm 02
+
+- FACT: DETR theo ảnh mèo/chó để tách ghép một-một lúc học khỏi dự đoán không NMS; Segment Anything theo điểm trên lốp xe để phân biệt prompt mơ hồ, chọn mask và dùng lại image embedding. Sơ đồ SAM thể hiện lượt attention cuối và nhánh điểm IoU riêng. Cả hai qua kiểm dạy lại và cổng A/B.
+- FACT: lint 0 lỗi, lần lượt 1/6 cảnh báo có lý do. Đã xem đủ 18/18 trang mỗi bài. Hai PDF giải thích bàn giao khớp bản build, hai PDF gốc không đổi. Đợt viết lại nhóm 02 đạt 11/11; backlog chưa xuất bản bắt đầu từ P3.7 Transformer-XL.
