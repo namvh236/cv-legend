@@ -342,3 +342,8 @@
 
 - FACT: DETR theo ảnh mèo/chó để tách ghép một-một lúc học khỏi dự đoán không NMS; Segment Anything theo điểm trên lốp xe để phân biệt prompt mơ hồ, chọn mask và dùng lại image embedding. Sơ đồ SAM thể hiện lượt attention cuối và nhánh điểm IoU riêng. Cả hai qua kiểm dạy lại và cổng A/B.
 - FACT: lint 0 lỗi, lần lượt 1/6 cảnh báo có lý do. Đã xem đủ 18/18 trang mỗi bài. Hai PDF giải thích bàn giao khớp bản build, hai PDF gốc không đổi. Đợt viết lại nhóm 02 đạt 11/11; backlog chưa xuất bản bắt đầu từ P3.7 Transformer-XL.
+
+## 2026-12-01 — Viết lại Bahdanau Attention, Transformer và BERT
+
+- FACT: P3.1 theo cụm “European Economic Area” để thấy bước sinh đổi chỗ đọc; P3.2 theo câu dịch mèo ăn cá để tách encoder self-attention, masked decoder self-attention và cross-attention; P3.3 theo cặp câu đi cửa hàng mua sữa để tách đoán token bị che, nhận biết câu liền sau và fine-tuning. Cả ba đạt kiểm dạy lại và cổng A/B.
+- FACT: lint 0 lỗi, lần lượt 0/8/5 cảnh báo có lý do. Đã xem đủ 11/15/15 trang. Ba PDF giải thích bàn giao khớp bản build từng byte, ba PDF gốc không đổi.

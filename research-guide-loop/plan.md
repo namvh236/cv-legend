@@ -19,7 +19,7 @@
 | --- | --- | --- | --- |
 | Phase 0 | Bootstrap project context (overview, plan, working, results, decisions, questions, changelog, guide) | completed | Các file tồn tại; `changelog.md` 2026-10-06 |
 | M1 | Guide đầu tiên (P1.1) hoàn thành theo chuẩn `prompt.md` mới (DEC-015) → kiểm chứng workflow trong `guide.md` end-to-end | completed | P1.1 và cả Section 1 được duyệt 2026-11-06 |
-| Phase 1–20 | Xử lý lần lượt Section 1 → 20 của `papers.md` | in_progress | Section 1: 14/14 đã viết lại theo DEC-030/033; Section 2: 11/11 đã bàn giao, 6/11 đã viết lại theo DEC-030/033; Section 3: 6/9, backlog tiếp theo P3.7. Milestone = mỗi section hoàn thành toàn bộ papers |
+| Phase 1–20 | Xử lý lần lượt Section 1 → 20 của `papers.md` | in_progress | Section 1: 14/14 đã viết lại theo DEC-030/033; Section 2: 11/11 đã viết lại; Section 3: 6/9 đã bàn giao, viết lại P3.1–P3.3, backlog chưa xuất bản bắt đầu ở P3.7. Milestone = mỗi section hoàn thành toàn bộ papers |
 | Final | 134 folder guide duy nhất trong `results/` (135 entry, P7.4 = P18.1) | planned | — |
 
 ## Thứ tự xử lý
@@ -88,9 +88,9 @@ Output path: `../results/<NN-group>/<slug>/` (`<slug>.research.md`, `<slug>.md` 
 
 | ID | Paper | Output slug | Status | Ghi chú |
 | --- | --- | --- | --- | --- |
-| P3.1 | [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/pdf/1409.0473) | `neural-machine-translation-by-jointly-learning-to-align-and-translate` | completed | 2026-11-20: cổng A/B pass sau errata số phương trình; lint 0 error/0 warn; PDF 11 trang đã xem đủ; cặp 1-Bahdanau Attention.pdf bàn giao trong final_result nhóm 03 |
-| P3.2 | [Attention Is All You Need](https://arxiv.org/pdf/1706.03762) | `attention-is-all-you-need` | completed | 2026-11-25: cổng A/B pass, lint 0 error/1 warn L-11 có lý do; PDF 11 trang đã xem đủ; cặp 2-Transformer.pdf bàn giao trong final_result nhóm 03 |
-| P3.3 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805) | `bert` | completed | 2026-11-20: cổng A/B pass sau errata extraction; lint 0 error/3 warn L-11/L-13 có lý do; PDF 13 trang đã xem đủ; cặp 3-BERT.pdf bàn giao trong final_result nhóm 03 |
+| P3.1 | [Neural Machine Translation by Jointly Learning to Align and Translate](https://arxiv.org/pdf/1409.0473) | `neural-machine-translation-by-jointly-learning-to-align-and-translate` | completed | Viết lại 2026-12-01: cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/0 cảnh báo; đã xem đủ PDF 11 trang; `final_result/paper_explain/03-attention-transformer-nlp/1-Bahdanau Attention.pdf` |
+| P3.2 | [Attention Is All You Need](https://arxiv.org/pdf/1706.03762) | `attention-is-all-you-need` | completed | Viết lại 2026-12-01: cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/8 cảnh báo có lý do; đã xem đủ PDF 15 trang; `final_result/paper_explain/03-attention-transformer-nlp/2-Transformer.pdf` |
+| P3.3 | [BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding](https://arxiv.org/pdf/1810.04805) | `bert` | completed | Viết lại 2026-12-01: cổng A/B và kiểm dạy lại đạt; lint 0 lỗi/5 cảnh báo có lý do; đã xem đủ PDF 15 trang; `final_result/paper_explain/03-attention-transformer-nlp/3-BERT.pdf` |
 | P3.4 | [Language Models are Unsupervised Multitask Learners (GPT-2)](https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf) | `gpt-2` | completed | 2026-11-25: cổng A/B pass sau phục hồi toán và 12 bảng; lint 0 error/0 warn; PDF 10 trang đã xem đủ; cặp 4-GPT-2.pdf nhóm 03 |
 | P3.5 | [Language Models are Few-Shot Learners (GPT-3)](https://arxiv.org/pdf/2005.14165) | `gpt-3` | completed | 2026-11-25: cổng A/B pass sau phục hồi 12 panel và sửa errata; lint 0 error/1 warn L-15 có lý do; PDF 15 trang đã xem đủ; cặp 5-GPT-3.pdf nhóm 03 |
 | P3.6 | [Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)](https://arxiv.org/pdf/1910.10683) | `t5` | completed | 2026-11-25: cổng A/B pass sau phục hồi ký hiệu, sentinel và errata; lint 0 error/1 warn L-15 có lý do; PDF 15 trang đã xem đủ; cặp 6-T5.pdf nhóm 03 |
