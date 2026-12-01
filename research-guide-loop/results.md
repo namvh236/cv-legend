@@ -24,9 +24,9 @@
 | P2.1 | Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation (R-CNN) | `../results/02-object-detection-segmentation/r-cnn/r-cnn.md` | 2026-11-30 (viết lại) |
 | P2.2 | Fast R-CNN | `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.md` | 2026-11-30 (viết lại) |
 | P2.3 | Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks | `../results/02-object-detection-segmentation/faster-r-cnn/faster-r-cnn.md` | 2026-11-30 (viết lại) |
-| P2.4 | You Only Look Once: Unified, Real-Time Object Detection (YOLO) | `../results/02-object-detection-segmentation/yolo/yolo.md` | 2026-11-17 |
-| P2.5 | U-Net: Convolutional Networks for Biomedical Image Segmentation | `../results/02-object-detection-segmentation/u-net/u-net.md` | 2026-11-17 |
-| P2.6 | Feature Pyramid Networks for Object Detection | `../results/02-object-detection-segmentation/fpn/fpn.md` | 2026-11-17 |
+| P2.4 | You Only Look Once: Unified, Real-Time Object Detection (YOLO) | `../results/02-object-detection-segmentation/yolo/yolo.md` | 2026-12-01 (viết lại) |
+| P2.5 | U-Net: Convolutional Networks for Biomedical Image Segmentation | `../results/02-object-detection-segmentation/u-net/u-net.md` | 2026-12-01 (viết lại) |
+| P2.6 | Feature Pyramid Networks for Object Detection | `../results/02-object-detection-segmentation/fpn/fpn.md` | 2026-12-01 (viết lại) |
 | P2.7 | Focal Loss for Dense Object Detection (RetinaNet) | `../results/02-object-detection-segmentation/retinanet/retinanet.md` | 2026-11-17 |
 | P2.8 | Mask R-CNN | `../results/02-object-detection-segmentation/mask-r-cnn/mask-r-cnn.md` | 2026-11-17 |
 | P2.9 | Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation (DeepLabv3+) | `../results/02-object-detection-segmentation/deeplabv3-plus/deeplabv3-plus.md` | 2026-11-17 |

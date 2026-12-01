@@ -9,11 +9,11 @@
 - **DECISION:** Từ DEC-030, cổng A kiểm toàn bộ `paper.md` với nguồn trước Research; cổng B kiểm toàn bộ bản giải thích với nguồn trước lint/build. Quy tắc, bằng chứng và điều kiện đi tiếp ở `guide.md` §2.1–2.3; file cũ chưa có bằng chứng không được mặc nhiên coi là đã qua.
 - **FACT:** `papers/` đã tải đủ 134 paper. Đợt tạo lại Markdown ngày 2026-11-11 theo DEC-029 chạy 134 ok; Adam được khôi phục bản cũ theo rào chắn engine (Q-015). SAM dùng bản arXiv đầy đủ và engine html. Còn 7 paper dùng engine pdf; mọi công thức phải đối chiếu trang render. Chi tiết chất lượng nguồn và cảnh báo ở Evidence DEC-029.
 - **FACT:** `final_result/` đánh số theo năm xuất bản trong từng nhóm (DEC-032); giữ cùng số cho paper gốc và bản giải thích.
-- **Current focus:** Lô viết lại P2.1–P2.3 đã bàn giao; nếu tiếp tục nhóm 02, paper kế tiếp là P2.4 YOLO. P3.7 Transformer-XL vẫn đứng đầu backlog chưa xuất bản.
+- **Current focus:** Đã bàn giao lại lô YOLO, U-Net và FPN. P3.7 Transformer-XL vẫn đứng đầu backlog chưa xuất bản.
 
 ## Current task
 
-- TODO: Khi mở lô viết lại kế tiếp ở nhóm 02, bắt đầu với P2.4: kiểm hiệu lực cổng A, bổ sung ví dụ và kiểm dạy lại trước cổng B. Không tự mở các bản đã giao ngoài lô được yêu cầu.
+- TODO: Nếu mở lô viết lại kế tiếp ở nhóm 02, bắt đầu ở P2.7 RetinaNet. Không tự mở các bản đã giao ngoài lô được yêu cầu.
 
 ## Paper kế tiếp sau Transformer-XL
 
