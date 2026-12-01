@@ -51,7 +51,7 @@ notes: FACT (arXiv API, 2026-10-06): các entry này đúng paper, chỉ khác t
 status: resolved (DEC-011) — link trong `papers.md` đã thay bằng `1901.02860`
 priority: high
 related_papers: P3.7
-notes: FACT (arXiv API, 2026-10-06): `1901.02834` = "Black hole magnetosphere with small scale flux tubes--II. Stability and dynamics" (thiên văn). Bài đúng: `1901.02860` "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context" → https://arxiv.org/pdf/1901.02860.
+notes: FACT (arXiv API, 2026-10-06): `1901.02834` = "Black hole magnetosphere with small scale flux tubes--II. Stability and dynamics" (thiên văn). Bài đúng: `1901.02860` "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context" → https://arxiv.org/pdf/1901.02860. FACT (2026-12-01): đã đối chiếu PDF v3 của URL thay thế và bàn giao P3.7; bằng chứng trong `transformer-xl.research.md`.
 
 ### Q-014 — Link LLaVA-NeXT sai; LLaVA-NeXT không có paper arXiv
 

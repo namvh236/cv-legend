@@ -4,31 +4,24 @@
 
 ## Tóm tắt
 
-- **FACT:** 31/134 guide đã bàn giao: 14 nhóm 1, 11 nhóm 2 và 6 nhóm 3. Danh sách ở `results.md`; trạng thái từng paper chỉ ở `plan.md`.
+- **FACT:** 34/134 guide đã bàn giao: 14 nhóm 1, 11 nhóm 2 và 9 nhóm 3. Danh sách ở `results.md`; trạng thái từng paper chỉ ở `plan.md`.
 - **FACT:** Chuẩn nội dung là `prompt.md` (DEC-018, DEC-019, DEC-021, DEC-023, DEC-028); quy định và ví dụ đã đồng bộ trực tiếp với yêu cầu đọc độc lập. Research giữ vị trí nguồn; publish giải thích tại chỗ, không còn mã Sec/Table/Fig. `merge_check.py` không còn áp dụng (DEC-026); `_sources/` và báo cáo gộp chỉ là lịch sử.
 - **DECISION:** Từ DEC-030, cổng A kiểm toàn bộ `paper.md` với nguồn trước Research; cổng B kiểm toàn bộ bản giải thích với nguồn trước lint/build. Quy tắc, bằng chứng và điều kiện đi tiếp ở `guide.md` §2.1–2.3; file cũ chưa có bằng chứng không được mặc nhiên coi là đã qua.
 - **FACT:** `papers/` đã tải đủ 134 paper. Đợt tạo lại Markdown ngày 2026-11-11 theo DEC-029 chạy 134 ok; Adam được khôi phục bản cũ theo rào chắn engine (Q-015). SAM dùng bản arXiv đầy đủ và engine html. Còn 7 paper dùng engine pdf; mọi công thức phải đối chiếu trang render. Chi tiết chất lượng nguồn và cảnh báo ở Evidence DEC-029.
 - **FACT:** `final_result/` đánh số theo năm xuất bản trong từng nhóm (DEC-032); giữ cùng số cho paper gốc và bản giải thích.
-- **Current focus:** Đã bàn giao lại toàn bộ 6 bài đã xuất bản của nhóm 03 (P3.1–P3.6). P3.7 Transformer-XL đứng đầu backlog chưa xuất bản.
+- **Current focus:** Nhóm 04 — Optimization & Transformer Building Blocks.
 
 ## Current task
 
-- TODO: Tiếp tục P3.7 Transformer-XL khi mở bài kế tiếp. Không tự mở lại các bản đã giao.
-
-## Paper kế tiếp sau Transformer-XL
-
-| ID | Paper | Slug |
-| --- | --- | --- |
-| P3.8 | XLNet: Generalized Autoregressive Pretraining for Language Understanding | `xlnet` |
-| P3.9 | ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators | `electra` |
+- TODO: P4.1 Adam: A Method for Stochastic Optimization (`adam`), mục đầu nhóm 04.
 
 ## Blockers
 
-- Không có.
+- Chưa chấp nhận đổi engine cho Adam; cần đối chiếu với PDF theo Q-015.
 
 ## Next actions
 
-1. Khi bàn giao Transformer-XL, chèn theo năm xuất bản và đánh lại số hai dãy PDF nhóm 03 nếu có thay đổi vị trí (DEC-032).
+1. Đối chiếu bản trích Adam với PDF, xử lý Q-015 và ghi cổng A; sau đó mới Research.
 2. Nếu sửa hoặc rebuild tài liệu vừa giao, kiểm lại cổng tương ứng và xem PDF trước khi làm mới bản trong `final_result/`.
 
 ## Lưu ý cho agent tiếp theo

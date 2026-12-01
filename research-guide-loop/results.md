@@ -38,6 +38,9 @@
 | P3.4 | Language Models are Unsupervised Multitask Learners (GPT-2) | `../results/03-attention-transformer-nlp/gpt-2/gpt-2.md` | 2026-12-01 (viết lại) |
 | P3.5 | Language Models are Few-Shot Learners (GPT-3) | `../results/03-attention-transformer-nlp/gpt-3/gpt-3.md` | 2026-12-01 (viết lại) |
 | P3.6 | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5) | `../results/03-attention-transformer-nlp/t5/t5.md` | 2026-12-01 (viết lại) |
+| P3.7 | Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context | `../results/03-attention-transformer-nlp/transformer-xl/transformer-xl.md` | 2026-12-01 |
+| P3.8 | XLNet: Generalized Autoregressive Pretraining for Language Understanding | `../results/03-attention-transformer-nlp/xlnet/xlnet.md` | 2026-12-01 |
+| P3.9 | ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators | `../results/03-attention-transformer-nlp/electra/electra.md` | 2026-12-01 |
 
 ## Insights đã xác nhận (cross-paper)
 
@@ -73,5 +76,8 @@
 - FACT — GPT-2: trên CNN/Daily Mail, dấu `TL;DR:` nâng ROUGE F1 trung bình từ 15,03 lên 21,40 mà không đổi mô hình; cách lấy ba câu ngẫu nhiên đạt 20,98 và vẫn cao hơn ở ROUGE-2. LAMBADA accuracy 63,24% dùng bộ lọc; không lọc đạt 52,66%. Nguồn: `../results/03-attention-transformer-nlp/gpt-2/gpt-2.research.md` (PDF pp5–6).
 - FACT — GPT-3: 175B đạt 86,4% accuracy LAMBADA few-shot so với 76,2% zero-shot (định dạng prompt khác). SuperGLUE test đạt 71,8 với 32 ví dụ mỗi tác vụ; WiC chỉ 49,4. Phép đo trên phần không bị gắn cờ trùng n-gram không loại trừ ảnh hưởng của ô nhiễm; nguồn đánh dấu PIQA và Winograd. Nguồn: `../results/03-attention-transformer-nlp/gpt-3/gpt-3.research.md`, Tables 3.2/3.8 và Sec 4.
 - FACT — T5: T5-11B đạt 90,3 GLUE/88,9 SuperGLUE trên test và 91,26 exact match SQuAD trên validation. Không vượt mốc BLEU của paper ở ba hướng dịch Anh–Đức/Pháp/Romania. Hai bảng bất nhất về BLEU Anh–Romania của ensemble trong thí nghiệm quy mô (28,57 và 28,09), nên không kết luận ensemble dẫn đầu ở hướng này. Nguồn: `../results/03-attention-transformer-nlp/t5/t5.research.md`, Tables 13/14 và phụ lục.
+- FACT — Transformer-XL: trên WikiText-103, với 10% vị trí khó nhất, RECL 900 so với 500 của QRNN cùng nhóm 151M; RECL 700 so 128 của Transformer cơ bản thuộc nhóm 128M khác. Hai nhóm dùng mốc chung khác nhau; không lấy 900 chia 128. Nguồn: `../results/03-attention-transformer-nlp/transformer-xl/transformer-xl.research.md`, PDF Table 8 và App C.
+- FACT — XLNet: cùng dữ liệu Wiki+Books, RACE 77,4 so 75,1 của BERT; cùng corpus không bảo đảm cùng FLOPs. Trong ablation riêng của XLNet, bỏ bộ nhớ theo segment giảm 1,11 điểm RACE và 0,83 điểm F1 SQuAD 2.0. Nguồn: `../results/03-attention-transformer-nlp/xlnet/xlnet.research.md`, PDF Tables 1 và 6.
+- FACT — ELECTRA: trên GLUE dev, Small đạt 79,9 so 75,1 của BERT-Small cùng 14 triệu tham số và 1,4×10^18 train FLOPs. Trong ablation riêng, chỉ chấm RTD tại các vị trí đã che làm điểm 85,0 giảm còn 82,4, trong khi thay `[MASK]` bằng mẫu generator trong bài MLM chỉ tăng 82,2 lên 82,4. Không dùng các mức tăng làm phép phân rã cộng được. Nguồn: `../results/03-attention-transformer-nlp/electra/electra.research.md`, PDF Tables 1 và 5.
 
 ## Comparisons đã xác nhận

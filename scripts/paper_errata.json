@@ -161,6 +161,21 @@
     "dino": {"arxiv_id": "2104.14294v2", "appendix": "Sx1", "copy": "as1", "bibliography": "bib"}
   },
   "html_pdf_figure_crops": {
+    "transformer-xl": {
+      "pdf_sha256": "6aa192b22820267309e8e7c501c514a3a3055256d9c8691b106c7f53f9098671",
+      "figures": {
+        "table-11.png": {"element_id": "A5.T11", "page": 17, "rect": [70, 141, 540, 554], "dpi": 240, "alt": "Table 11: Kershaw context, generation and reference", "why": "giữ đoạn dẫn, hai cột và gạch dưới cụm another back injury"},
+        "table-12.png": {"element_id": "A5.T12", "page": 18, "rect": [70, 114, 540, 574], "dpi": 240, "alt": "Table 12: plant context, generation and reference", "why": "giữ đoạn dẫn, hai cột và tiêu đề trang được gạch dưới"},
+        "table-13.png": {
+          "element_id": "A5.T13", "page": 19, "rect": [70, 72, 540, 761], "dpi": 240,
+          "alt": "Table 13: Dürenstein context, generation and reference",
+          "why": "giữ đầu bảng hai cột và các ngày màu magenta, đặt trước caption",
+          "continuations": {
+            "table-13-2.png": {"page": 20, "rect": [70, 66, 540, 128], "dpi": 240, "alt": "Table 13 continued: end of generation and reference", "why": "giữ đủ phần hai của bảng và ngày cuối trước caption"}
+          }
+        }
+      }
+    },
     "dino": {
       "pdf_sha256": "aa464cfd59a428890190bea1065823a491a853478b4fb2a25f5eb44d442ce296",
       "figures": {
@@ -399,6 +414,37 @@
     {"find": "$200$$400$$600$$800$$1{,}000$$75$$76$$77$$78$$79$$80$$81$$82$$83$$84$$85$Pre-training Steps (Thousands)MNLI Dev AccuracyBERT${}_{\\textsc{BASE}}$ (Masked LM)BERT${}_{\\textsc{BASE}}$ (Left-to-Right)", "replace": "Figure 5 data (from original pgfplots coordinates, checked against PDF): the horizontal axis is pre-training steps in thousands; the vertical axis is MNLI Dev Accuracy. Lines connect the following points.\n\n| Pre-training steps (thousands) | BERT BASE (Masked LM) | BERT BASE (Left-to-Right) |\n| --- | --- | --- |\n| 30 | 78.6 | 79.4 |\n| 50 | 79.6 | 79.8 |\n| 100 | 80.5 | 80.3 |\n| 200 | 82.2 | 81.0 |\n| 400 | 83.2 | 81.7 |\n| 600 | 84.0 | 81.9 |\n| 800 | 84.3 | 82.1 |\n| 1000 | 84.4 | 82.2 |", "count": 1, "page": "16", "why": "Đồ thị pgfplots trong HTML chỉ còn nhãn rời; khôi phục đủ tọa độ hai đường từ steps_ablation_fig.tex, đã đối chiếu đồ thị PDF p16; giữ caption gốc"},
     {"find": "[^9]\n\n## 4 Experiments", "replace": "## 4 Experiments", "count": 1, "page": "5", "why": "Bỏ footnote marker mồ côi do LaTeXML; nội dung FAQ và marker trong caption GLUE vẫn giữ"},
     {"find": "\n[^9]: footnotetext: See (10) in <https://gluebenchmark.com/faq>.", "replace": "", "count": 1, "page": "5", "why": "Bỏ định nghĩa footnote FAQ lặp ở cuối extract; định nghĩa đầy đủ đã có ngay dưới caption GLUE"}
+  ],
+  "transformer-xl": [
+    {"find": "Zihang Dai\n  \nZhilin Yang\n  \nYiming Yang\nAffiliation: Carnegie Mellon University\n  \nJaime Carbonell\nAffiliation: Carnegie Mellon University\n  \nQuoc V. Le, Ruslan Salakhutdinov\nAffiliation: Carnegie Mellon University\nAffiliation: Google Brain{dzihang,zhiliny,yiming,jgc,rsalakhu}@cs.cmu.edu, qvl@google.com", "replace": "Zihang Dai<sup>1,2</sup>[^equal], Zhilin Yang<sup>1,2</sup>[^equal], Yiming Yang<sup>1</sup>, Jaime Carbonell<sup>1</sup>, Quoc V. Le<sup>2</sup>, Ruslan Salakhutdinov<sup>1</sup>\n\n<sup>1</sup>Carnegie Mellon University, <sup>2</sup>Google Brain\n\n{dzihang,zhiliny,yiming,jgc,rsalakhu}@cs.cmu.edu, qvl@google.com", "count": 1, "page": "1", "why": "Khôi phục liên kết từng tác giả–cơ quan và dấu đồng đóng góp"},
+    {"find": "[^1]: footnotetext: Equal contribution.", "replace": "[^equal]: Equal contribution.", "count": 1, "page": "1", "why": "Tách footnote đồng đóng góp khỏi footnote link kho mã"},
+    {"find": "\n[^1]\n", "replace": "\n", "count": 1, "page": "1", "why": "Bỏ marker mồ côi; dẫn link còn gắn đúng ở cuối abstract"},
+    {"find": "algorithms Gal and Ghahramani (2016)\n, speeding up the Softmax computation (Grave et al., 2016a)\n,", "replace": "algorithms (Gal and Ghahramani, 2016), speeding up the Softmax computation (Grave et al., 2016a),", "count": 1, "page": "2", "why": "Khôi phục dấu ngoặc trích dẫn và dấu câu đúng với PDF"},
+    {"find": "optimization Wu et al. (2016); Li et al. (2018).", "replace": "optimization (Wu et al., 2016; Li et al., 2018).", "count": 1, "page": "2", "why": "Gắn hai trích dẫn đúng vào mệnh đề trước"},
+    {"find": "\n1. 1. \n", "replace": "\n1. \n", "count": 1, "page": "14", "why": "Bỏ số bước thuật toán RECL lặp do LaTeXML"},
+    {"find": "\n2. 2. \n", "replace": "\n2. \n", "count": 1, "page": "14", "why": "Bỏ số bước thuật toán RECL lặp do LaTeXML"}
+  ],
+  "xlnet": [
+    {"find": "we set the partial prediction constant $K$ as 6 (see Section 1)", "replace": "we set the partial prediction constant $K$ as 6 (see Section 2.3)", "count": 1, "page": "7", "why": "Khôi phục tham chiếu Section 2.3 theo PDF, LaTeXML trỏ nhầm vào Figure 1"},
+    {"find": "optimization difficulty (see Section 1)", "replace": "optimization difficulty (see Section 2.3)", "count": 1, "page": "9", "why": "Khôi phục tham chiếu Section 2.3 theo PDF, LaTeXML trỏ nhầm vào Figure 1"},
+    {"find": "under the permutation objective, as discussed in Section 1.", "replace": "under the permutation objective, as discussed in Section 2.3.", "count": 1, "page": "12", "why": "Khôi phục tham chiếu Section 2.3 theo PDF, LaTeXML trỏ nhầm vào Figure 1"},
+    {"find": "$$m \\tilde{{\\mathbf{h}}}^{(m)}$$", "replace": "Cached layer-$m$ content represetation (memory) from previous segment: $\\tilde{{\\mathbf{h}}}^{(m)}$", "count": 1, "page": "12", "why": "Khôi phục hai dòng intertext bị mất trong Appendix A.2, giữ lỗi chữ của nguồn"},
+    {"find": "$$m=1,\\cdots,M$$", "replace": "For the Transformer-XL layer $m=1,\\cdots,M$, attention with relative positional encoding and position-wise feed-forward are consecutively employed to update the represetntations:", "count": 1, "page": "12", "why": "Khôi phục hai dòng intertext bị mất trong Appendix A.2, giữ lỗi chữ của nguồn"},
+    {"find": "| Dropout | 0.1 | | | |", "replace": "| Dropout | 0.1 | 0.1 | 0.1 | 0.1 |", "count": 1, "page": "14", "why": "Khôi phục phạm vi 4 tác vụ của các ô gộp theo PDF"},
+    {"find": "| Attention dropout | 0.1 | | | |", "replace": "| Attention dropout | 0.1 | 0.1 | 0.1 | 0.1 |", "count": 1, "page": "14", "why": "Khôi phục phạm vi 4 tác vụ của các ô gộp theo PDF"},
+    {"find": "| Learning rate decay | linear | | | |", "replace": "| Learning rate decay | linear | linear | linear | linear |", "count": 1, "page": "14", "why": "Khôi phục phạm vi 4 tác vụ của các ô gộp theo PDF"},
+    {"find": "| Weight decay | 0.01 | | | |", "replace": "| Weight decay | 0.01 | 0.01 | 0.01 | 0.01 |", "count": 1, "page": "14", "why": "Khôi phục phạm vi 4 tác vụ của các ô gộp theo PDF"},
+    {"find": "Zhilin Yang\n  \nZihang Dai\n  \nYiming Yang\nAffiliation: Carnegie Mellon University\n  \nJaime Carbonell\nAffiliation: Carnegie Mellon University\n  \nRuslan Salakhutdinov, Quoc V. Le\nAffiliation: Carnegie Mellon University\nAffiliation: Google AI Brain Team{zhiliny,dzihang,yiming,jgc,rsalakhu}@cs.cmu.edu, qvl@google.com", "replace": "Zhilin Yang∗¹, Zihang Dai∗¹², Yiming Yang¹, Jaime Carbonell¹, Ruslan Salakhutdinov¹, Quoc V. Le²\n\n¹ Carnegie Mellon University, ² Google AI Brain Team\n\n{zhiliny,dzihang,yiming,jgc,rsalakhu}@cs.cmu.edu, qvl@google.com\n\n∗ Equal contribution. Order determined by swapping the one in [9].", "count": 1, "page": "1", "why": "Khôi phục dấu đóng góp ngang nhau, đơn vị và chú thích trong khối tác giả"},
+    {"find": "\n[^1]\n\n## 1 Introduction", "replace": "\n## 1 Introduction", "count": 1, "page": "1", "why": "Bỏ marker footnote mồ côi, giữ liên kết GitHub trong Abstract"},
+    {"find": "\n[^1]: footnotetext: Equal contribution. Order determined by swapping the one in [9].", "replace": "", "count": 1, "page": "1", "why": "Bỏ định nghĩa footnote trùng nhãn với URL GitHub, nội dung đã chuyển lên khối tác giả"},
+    {"find": "\\*[inlinelist,1]label=(),\n\n", "replace": "", "count": 1, "page": "1", "why": "Bỏ dòng sinh từ thiết lập enumitem, không có nội dung PDF"}
+  ],
+  "electra": [
+    {"find": "| Model | Train FLOPs | Params | SQuAD 1.1 dev…. | | SQuAD 2.0 dev…. | | SQuAD 2.0 test | |\n| Model | Train FLOPs | Params | EM | F1 | EM | F1 | EM | F1 |\n", "replace": "| Model | Train FLOPs | Params | SQuAD 1.1 dev EM | SQuAD 1.1 dev F1 | SQuAD 2.0 dev EM | SQuAD 2.0 dev F1 | SQuAD 2.0 test EM | SQuAD 2.0 test F1 |\n", "count": 1, "page": "8", "why": "Bỏ chữ ẩn do LaTeXML xuất ra; gộp header hai hàng và giữ nhóm của từng cột EM và F1"},
+    {"find": "| Generator Size (multiplier for hidden-size, | 1/4 | 1/3 | 1/4 |\n| FFN-size, and num-attention-heads) | 1/4 | 1/3 | 1/4 |\n", "replace": "| Generator Size (multiplier for hidden-size, FFN-size, and num-attention-heads) | 1/4 | 1/3 | 1/4 |\n", "count": 1, "page": "14", "why": "Gộp hai dòng nhãn Generator Size thành một hàng như PDF"},
+    {"find": "\n|  |\n| --- |\n|  |\n", "replace": "\n", "count": 1, "page": "1", "why": "Bỏ bảng rỗng LaTeXML sinh sau Abstract"},
+    {"find": "\n1. 1. \n", "replace": "\n1. \n", "count": 1, "page": "5", "why": "Bỏ số thứ tự lặp trong quy trình hai giai đoạn"},
+    {"find": "\n2. 2. \n", "replace": "\n2. \n", "count": 1, "page": "5", "why": "Bỏ số thứ tự lặp trong quy trình hai giai đoạn"}
   ],
   "attention-is-all-you-need": [
     {"find": ". Noam proposed", "replace": ".\n    Noam proposed", "count": 1, "page": "1", "why": "Tách câu đóng góp thành các dòng ngắn có thụt footnote để bước wrap không làm trôi cấu trúc"},

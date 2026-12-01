@@ -352,3 +352,8 @@
 
 - FACT: GPT-2 theo một mẩu tin thư viện để tách tác động của cue khỏi cập nhật trọng số; GPT-3 theo ba prompt dịch `cheese` để phân biệt ví dụ trong ngữ cảnh với huấn luyện; T5 theo một câu bị che đoạn để nối sentinel, task prefix và chuyển giao, đồng thời tách thí nghiệm khảo sát khỏi công thức cuối. Cả ba đạt kiểm dạy lại và cổng A/B.
 - FACT: lint 0 lỗi, mỗi bài 1 cảnh báo có lý do. Đã xem đủ 10/17/18 trang; ba PDF giải thích bàn giao khớp bản build từng byte, PDF gốc không đổi. Đã viết lại cả 6 bài đã bàn giao của nhóm 03.
+
+## 2026-12-01 — Hoàn thành nhóm 03: Transformer-XL, XLNet, ELECTRA
+
+- FACT: P3.7 giải thích cache và relative position qua hai đoạn câu; P3.8 lần theo thứ tự dự đoán và hai luồng qua “New York is a city”; P3.9 phân biệt từ được generator điền với token thực sự bị thay. Cổng A/B và kiểm dạy lại đều đạt; lint 0 lỗi/0 cảnh báo; đã xem đủ 10/9/9 trang.
+- FACT: Errata LaTeXML cho ba nguồn; hỗ trợ giữ các mảnh bảng PDF liên trang trước một caption. Đã chạy converter trên ba nguồn và smoke kiểm cả hai engine. Bàn giao `5-Transformer-XL.pdf`, `6-XLNet.pdf`, `9-ELECTRA.pdf`; dời GPT-3 và T5 sang số 7 và 8 theo năm công bố, nội dung không đổi. Đã so từng byte cả chín cặp; tiếp theo P4.1 Adam.

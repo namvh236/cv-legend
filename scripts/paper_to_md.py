@@ -310,6 +310,9 @@ def _insert_html_pdf_crops(
             notes.append(_write_html_pdf_crop(doc, figdir / name, crop))
             node.clear()
             node.append(placeholder(f"\n\n![{crop['alt']}](figures/{name})\n\n"))
+            for continuation, region in crop.get("continuations", {}).items():
+                notes.append(_write_html_pdf_crop(doc, figdir / continuation, region))
+                node.append(placeholder(f"\n\n![{region['alt']}](figures/{continuation})\n\n"))
             for caption in captions:
                 node.append(caption)
     return notes
