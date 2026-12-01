@@ -332,3 +332,8 @@
 
 - FACT: YOLO theo ảnh chó và xe đạp từ gán ô đến lọc trùng; U-Net theo hai tế bào sát nhau để tách việc tô pixel và giữ khe; FPN theo biển báo và xe buýt để phân biệt cỡ anchor của RPN với level đọc RoI của detector. Ba bài đạt kiểm dạy lại và cổng A/B.
 - FACT: lint 0 lỗi, lần lượt 1/14/1 cảnh báo có lý do; đã xem đủ 11/13/13 trang. Ba PDF giải thích bàn giao khớp bản build, ba PDF gốc không đổi. Nhóm 02 đã viết lại 6/11 bài; nếu tiếp tục, bắt đầu từ P2.7 RetinaNet.
+
+## 2026-12-01 — Viết lại RetinaNet, Mask R-CNN và DeepLabv3+
+
+- FACT: RetinaNet theo xe đạp bị che để phân biệt mất cân bằng nhãn với tổng loss nền dễ; Mask R-CNN theo hai người chồng nhau để tách bounding box, RoIAlign và mask riêng; DeepLabv3+ theo chân ngựa trước hàng rào để tách ngữ cảnh rộng, độ mịn của lưới và phục hồi biên. Ba bài qua kiểm dạy lại và cổng A/B.
+- FACT: lint 0 lỗi; lần lượt 1/11/5 cảnh báo có lý do. Đã xem đủ 10/16/15 trang. Ba PDF giải thích bàn giao khớp bản build từng byte, ba PDF gốc không đổi. Nhóm 02 đã viết lại 9/11 bài, còn DETR và Segment Anything.
