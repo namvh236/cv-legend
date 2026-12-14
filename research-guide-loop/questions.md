@@ -62,10 +62,12 @@ notes: FACT (2026-10-06): `2406.16837` = "A Certifiable Algorithm for Simultaneo
 
 ### Q-015 — Adam giữ bản Markdown cũ do engine tự đổi khi tạo lại corpus
 
-status: open
+status: answered (2026-12-09) — HTML v9 chỉ bọc PDF; dùng HTML v8 làm đầu vào, giữ PDF v9 làm chuẩn.
 priority: medium
 related_papers: P4.1
 notes: FACT (2026-11-11, DEC-029): lần chạy `paper_to_md.py --all --force` thành công nhưng `adam` đổi engine pdf → html ngoài dự kiến. Đã khôi phục nguyên `paper.md` và `figures/` từ `/tmp/papers-md-backup-2026-11-11.tar`; paper này còn dùng bản Markdown cũ, chưa có các bản sửa của converter. Cần đối chiếu HTML/PDF trước khi chấp nhận đổi engine và tạo lại riêng; không thay status trong `plan.md`.
+notes (2026-12-09): FACT: Hai PDF có 15 trang; khác nội dung ở cơ quan/email tác giả, điều kiện $\beta_2$ trong đoạn RMSProp và vế phải công thức truy hồi AdaMax. Tái tạo `paper.md` riêng, phục hồi các khác biệt trên và dùng ảnh cắt từ PDF v9 cho hai thuật toán và các đồ thị. PDF gốc không đổi.
+evidence: Cổng A `pass`; phạm vi, SHA-256 và kết quả đối chiếu từng trang ở `../results/04-optimization-transformer-blocks/adam/adam.research.md`.
 
 ## Methodology questions
 
@@ -109,10 +111,10 @@ notes: FACT: bảng cấu hình huấn luyện của bản viết lại giữ ng
 
 ### Q-016 — Cổng A của Session 1 paper-vlm: khôi phục sai lệch LaTeXML
 
-status: open (2026-11-30)
+status: open (2026-11-30; cập nhật 2026-12-01)
 priority: high
-related_papers: V1.3–V1.7
-notes: FACT: DINO đã qua cổng A sau khi sửa trích xuất. Còn mở: iBOT trỏ nhầm bảng/hình; DINOv2 và Registers mất dấu đánh dấu kết quả; ADE20K mất ánh xạ tác giả–cơ quan và nhóm cột; DINOv3 tách Bảng 9 mất tên model và phần fine-grained classification trỏ sai bảng. Bằng chứng PDF/Markdown và SHA-256 ở mục cổng A của từng `.research.md` trong `../paper-vlm/results/01-foundations-patch-features/`. Không dùng bản đang bị chặn cho Research.
+related_papers: V1.6, V1.7
+notes: FACT: DINO, iBOT, DINOv2 và Registers đã qua cổng A (đủ trang, errata trong `scripts/paper_errata.json`, bằng chứng ở `.research.md`). Còn mở: ADE20K mất ánh xạ tác giả–cơ quan và nhóm cột; DINOv3 tách Bảng 9 mất tên model và phần fine-grained classification trỏ sai bảng. Bằng chứng PDF/Markdown và SHA-256 ở mục cổng A của từng `.research.md` trong `../paper-vlm/results/01-foundations-patch-features/`. Không dùng bản đang bị chặn cho Research.
 
 ## Comparison questions
 

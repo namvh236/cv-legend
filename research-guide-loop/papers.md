@@ -49,34 +49,37 @@
 1. **Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation (R-CNN)**  
    https://arxiv.org/pdf/1311.2524
 
-2. **Fast R-CNN**  
+2. **Fully Convolutional Networks for Semantic Segmentation (FCN)**  
+   https://arxiv.org/pdf/1411.4038
+
+3. **Fast R-CNN**  
    https://arxiv.org/pdf/1504.08083
 
-3. **Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks**  
+4. **Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks**  
    https://arxiv.org/pdf/1506.01497
 
-4. **You Only Look Once: Unified, Real-Time Object Detection (YOLO)**  
+5. **You Only Look Once: Unified, Real-Time Object Detection (YOLO)**  
    https://arxiv.org/pdf/1506.02640
 
-5. **U-Net: Convolutional Networks for Biomedical Image Segmentation**  
+6. **U-Net: Convolutional Networks for Biomedical Image Segmentation**  
    https://arxiv.org/pdf/1505.04597
 
-6. **Feature Pyramid Networks for Object Detection (FPN)**  
+7. **Feature Pyramid Networks for Object Detection (FPN)**  
    https://arxiv.org/pdf/1612.03144
 
-7. **Focal Loss for Dense Object Detection (RetinaNet)**  
+8. **Focal Loss for Dense Object Detection (RetinaNet)**  
    https://arxiv.org/pdf/1708.02002
 
-8. **Mask R-CNN**  
+9. **Mask R-CNN**  
    https://arxiv.org/pdf/1703.06870
 
-9. **DeepLabv3+: Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation**  
+10. **DeepLabv3+: Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation**  
    https://arxiv.org/pdf/1802.02611
 
-10. **End-to-End Object Detection with Transformers (DETR)**  
+11. **End-to-End Object Detection with Transformers (DETR)**  
     https://arxiv.org/pdf/2005.12872
 
-11. **Segment Anything**  
+12. **Segment Anything**  
     https://arxiv.org/pdf/2304.02643
 
 ## 3. Attention → Transformer → NLP — 2014 → 2020
@@ -87,25 +90,28 @@
 2. **Attention Is All You Need**  
    https://arxiv.org/pdf/1706.03762
 
-3. **BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding**  
+3. **Deep contextualized word representations (ELMo)**  
+   https://arxiv.org/pdf/1802.05365
+
+4. **BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding**  
    https://arxiv.org/pdf/1810.04805
 
-4. **Language Models are Unsupervised Multitask Learners (GPT-2)**  
+5. **Language Models are Unsupervised Multitask Learners (GPT-2)**  
    https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf
 
-5. **Language Models are Few-Shot Learners (GPT-3)**  
+6. **Language Models are Few-Shot Learners (GPT-3)**  
    https://arxiv.org/pdf/2005.14165
 
-6. **Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)**  
+7. **Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5)**  
    https://arxiv.org/pdf/1910.10683
 
-7. **Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context**  
+8. **Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context**  
    https://arxiv.org/pdf/1901.02860
 
-8. **XLNet: Generalized Autoregressive Pretraining for Language Understanding**  
+9. **XLNet: Generalized Autoregressive Pretraining for Language Understanding**  
    https://arxiv.org/pdf/1906.08237
 
-9. **ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators**  
+10. **ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators**  
    https://arxiv.org/pdf/2003.10555
 
 ## 4. Optimization & Transformer Building Blocks — 2014 → 2023
@@ -166,6 +172,9 @@
 11. **iBOT: Image BERT Pre-Training with Online Tokenizer**  
     https://arxiv.org/pdf/2111.07832
 
+12. **DINOv2: Learning Robust Visual Features without Supervision**  
+   https://arxiv.org/pdf/2304.07193
+
 ## 6. Generative AI — 2013 → 2023
 
 1. **Auto-Encoding Variational Bayes (VAE)**  
@@ -177,31 +186,40 @@
 3. **Neural Discrete Representation Learning (VQ-VAE)**  
    https://arxiv.org/pdf/1711.00937
 
-4. **Denoising Diffusion Probabilistic Models (DDPM)**  
+4. **A Style-Based Generator Architecture for Generative Adversarial Networks (StyleGAN)**  
+   https://arxiv.org/pdf/1812.04948
+
+5. **Denoising Diffusion Probabilistic Models (DDPM)**  
    https://arxiv.org/pdf/2006.11239
 
-5. **Denoising Diffusion Implicit Models (DDIM)**  
+6. **Denoising Diffusion Implicit Models (DDIM)**  
    https://arxiv.org/pdf/2010.02502
 
-6. **Diffusion Models Beat GANs on Image Synthesis**  
+7. **Taming Transformers for High-Resolution Image Synthesis (VQ-GAN)**  
+   https://arxiv.org/pdf/2012.09841
+
+8. **Zero-Shot Text-to-Image Generation (DALL-E)**  
+   https://arxiv.org/pdf/2102.12092
+
+9. **Diffusion Models Beat GANs on Image Synthesis**  
    https://arxiv.org/pdf/2105.05233
 
-7. **Classifier-Free Diffusion Guidance**  
+10. **Classifier-Free Diffusion Guidance**  
    https://arxiv.org/pdf/2207.12598
 
-8. **High-Resolution Image Synthesis with Latent Diffusion Models**  
+11. **High-Resolution Image Synthesis with Latent Diffusion Models**  
    https://arxiv.org/pdf/2112.10752
 
-9. **Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding (Imagen)**  
+12. **Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding (Imagen)**  
    https://arxiv.org/pdf/2205.11487
 
-10. **DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation**  
+13. **DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation**  
     https://arxiv.org/pdf/2208.12242
 
-11. **Scalable Diffusion Models with Transformers (DiT)**  
+14. **Scalable Diffusion Models with Transformers (DiT)**  
     https://arxiv.org/pdf/2212.09748
 
-12. **Adding Conditional Control to Text-to-Image Diffusion Models (ControlNet)**  
+15. **Adding Conditional Control to Text-to-Image Diffusion Models (ControlNet)**  
     https://arxiv.org/pdf/2302.05543
 
 ## 7. Scaling → Foundation Models → LLM — 2020 → 2023
@@ -212,39 +230,60 @@
 2. **Training Compute-Optimal Large Language Models (Chinchilla)**  
    https://arxiv.org/pdf/2203.15556
 
-3. **LLaMA: Open and Efficient Foundation Language Models**  
+3. **PaLM: Scaling Language Modeling with Pathways**  
+   https://arxiv.org/pdf/2204.02311
+
+4. **LLaMA: Open and Efficient Foundation Language Models**  
    https://arxiv.org/pdf/2302.13971
 
-4. **Mamba: Linear-Time Sequence Modeling with Selective State Spaces**  
+5. **Mamba: Linear-Time Sequence Modeling with Selective State Spaces**  
    https://arxiv.org/pdf/2312.00752
 
 ## 8. LLM Training, Alignment & Adaptation — 2021 → 2023
 
-1. **LoRA: Low-Rank Adaptation of Large Language Models**  
+1. **Proximal Policy Optimization Algorithms (PPO)**  
+   https://arxiv.org/pdf/1707.06347
+
+2. **LoRA: Low-Rank Adaptation of Large Language Models**  
    https://arxiv.org/pdf/2106.09685
 
-2. **Training Language Models to Follow Instructions with Human Feedback (InstructGPT)**  
+3. **Training Language Models to Follow Instructions with Human Feedback (InstructGPT)**  
    https://arxiv.org/pdf/2203.02155
 
-3. **QLoRA: Efficient Finetuning of Quantized LLMs**  
+4. **Constitutional AI: Harmlessness from AI Feedback**  
+   https://arxiv.org/pdf/2212.08073
+
+5. **QLoRA: Efficient Finetuning of Quantized LLMs**  
    https://arxiv.org/pdf/2305.14314
 
-4. **Direct Preference Optimization: Your Language Model is Secretly a Reward Model (DPO)**  
+6. **Direct Preference Optimization: Your Language Model is Secretly a Reward Model (DPO)**  
    https://arxiv.org/pdf/2305.18290
 
 ## 9. Vision-Language & Multimodal AI — 2021 → 2023
 
-1. **Learning Transferable Visual Models From Natural Language Supervision (CLIP)**  
+1. **Scaling Up Visual and Vision-Language Representation Learning With Noisy Text Supervision (ALIGN)**  
+   https://arxiv.org/pdf/2102.05918
+
+2. **Learning Transferable Visual Models From Natural Language Supervision (CLIP)**  
    https://arxiv.org/pdf/2103.00020
 
-2. **BLIP: Bootstrapping Language-Image Pre-training**  
+3. **BLIP: Bootstrapping Language-Image Pre-training**  
    https://arxiv.org/pdf/2201.12086
 
-3. **BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models**  
+4. **Flamingo: a Visual Language Model for Few-Shot Learning**  
+   https://arxiv.org/pdf/2204.14198
+
+5. **BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models**  
    https://arxiv.org/pdf/2301.12597
 
-4. **Visual Instruction Tuning (LLaVA)**  
+6. **Sigmoid Loss for Language Image Pre-Training (SigLIP)**  
+   https://arxiv.org/pdf/2303.15343
+
+7. **Visual Instruction Tuning (LLaVA)**  
    https://arxiv.org/pdf/2304.08485
+
+8. **Florence-2: Advancing a Unified Representation for a Variety of Vision Tasks**  
+   https://arxiv.org/pdf/2311.06242
 
 ## 10. Retrieval-Augmented AI & Agents — 2020 → 2023
 
@@ -269,11 +308,17 @@
 7. **Toolformer: Language Models Can Teach Themselves to Use Tools**  
    https://arxiv.org/pdf/2302.04761
 
-8. **Tree of Thoughts: Deliberate Problem Solving with Large Language Models**  
+8. **Generative Agents: Interactive Simulacra of Human Behavior**  
+   https://arxiv.org/pdf/2304.03442
+
+9. **Tree of Thoughts: Deliberate Problem Solving with Large Language Models**  
    https://arxiv.org/pdf/2305.10601
 
-9. **Reflexion: Language Agents with Verbal Reinforcement Learning**  
+10. **Reflexion: Language Agents with Verbal Reinforcement Learning**  
    https://arxiv.org/pdf/2303.11366
+
+11. **Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection**  
+   https://arxiv.org/pdf/2310.11511
 
 ## 11. AI Systems & Efficient Training — 2019 → 2023
 
@@ -372,19 +417,22 @@
 
 ## 15. DeepSeek — MoE & Efficient LLM Architecture — 2024 → 2025
 
-1. **DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model**  
+1. **DeepSeekMoE: Towards Ultimate Expert Specialization in Mixture-of-Experts Language Models**  
+   https://arxiv.org/pdf/2401.06066
+
+2. **DeepSeek-V2: A Strong, Economical, and Efficient Mixture-of-Experts Language Model**  
    https://arxiv.org/pdf/2405.04434
 
-2. **DeepSeek-V3 Technical Report**  
+3. **DeepSeek-V3 Technical Report**  
    https://arxiv.org/pdf/2412.19437
 
-3. **DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models**  
+4. **DeepSeek-V3.2: Pushing the Frontier of Open Large Language Models**  
    https://arxiv.org/pdf/2512.02556
 
-4. **DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition**  
+5. **DeepSeek-Prover-V2: Advancing Formal Mathematical Reasoning via Reinforcement Learning for Subgoal Decomposition**  
    https://arxiv.org/pdf/2504.21801
 
-5. **DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning**  
+6. **DeepSeekMath-V2: Towards Self-Verifiable Mathematical Reasoning**  
    https://arxiv.org/pdf/2511.22570
 
 ## 16. DeepSeek — AI Infrastructure & Training Systems — 2024 → 2025
@@ -405,13 +453,16 @@
 
 ## 18. Efficient Sequence Modeling — 2023 → 2025
 
-1. **Mamba: Linear-Time Sequence Modeling with Selective State Spaces**  
+1. **RWKV: Reinventing RNNs for the Transformer Era**  
+   https://arxiv.org/pdf/2305.13048
+
+2. **Mamba: Linear-Time Sequence Modeling with Selective State Spaces**  
    https://arxiv.org/pdf/2312.00752
 
-2. **Mamba-2: Transformers are SSMs**  
+3. **Mamba-2: Transformers are SSMs**  
    https://arxiv.org/pdf/2405.21060
 
-3. **Jamba: A Hybrid Transformer-Mamba Language Model**  
+4. **Jamba: A Hybrid Transformer-Mamba Language Model**  
    https://arxiv.org/pdf/2403.19887
 
 ## 19. LLM Training & Open-Weight Ecosystem — 2024 → 2025
@@ -419,28 +470,37 @@
 1. **Phi-3 Technical Report: A Highly Capable Language Model Locally on Your Phone**  
    https://arxiv.org/pdf/2404.14219
 
-2. **Phi-4 Technical Report**  
+2. **DataComp-LM: In search of the next generation of training sets for language models**  
+   https://arxiv.org/pdf/2406.11794
+
+3. **Phi-4 Technical Report**  
    https://arxiv.org/pdf/2412.08905
 
-3. **OLMo 2: The First Truly Open, Fully Transparent Language Model Family**  
+4. **OLMo 2: The First Truly Open, Fully Transparent Language Model Family**  
    https://arxiv.org/pdf/2501.00656
 
-4. **Qwen2.5-Coder Technical Report**  
+5. **Qwen2.5-Coder Technical Report**  
    https://arxiv.org/pdf/2409.12186
 
 ## 20. Multimodal Foundation Models — 2024 → 2025
 
-1. **LLaVA-NeXT: Improved Reasoning, OCR, and World Knowledge**  
-   https://llava-vl.github.io/blog/2024-01-30-llava-next/
+1. **Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond**  
+   https://arxiv.org/pdf/2308.12966
 
 2. **InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks**  
    https://arxiv.org/pdf/2312.14238
 
-3. **Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution**  
+3. **LLaVA-NeXT: Improved Reasoning, OCR, and World Knowledge**  
+   https://llava-vl.github.io/blog/2024-01-30-llava-next/
+
+4. **Qwen2-VL: Enhancing Vision-Language Model's Perception of the World at Any Resolution**  
    https://arxiv.org/pdf/2409.12191
 
-4. **Qwen2.5-VL Technical Report**  
+5. **Molmo and PixMo: Open Weights and Open Data for State-of-the-Art Vision-Language Models**  
+   https://arxiv.org/pdf/2409.17146
+
+6. **Qwen2.5-VL Technical Report**  
    https://arxiv.org/pdf/2502.13923
 
-5. **MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale**  
+7. **MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale**  
    https://aclanthology.org/2025.acl-long.680.pdf

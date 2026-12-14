@@ -304,6 +304,10 @@
 
 - FACT: ghi nhận bản P1.8 viết lại ngày 2026-11-25: cổng A/B và kiểm dạy lại đạt, lint 0 lỗi/2 cảnh báo có lý do, đã xem đủ 12 trang. Đối chiếu SHA-256 xác nhận PDF bàn giao trùng bản build; không thay PDF.
 
+## 2026-11-30 — Khởi tạo project `paper-vlm`
+
+- FACT: thêm `research-guide-loop/paper-vlm.md` (19 paper: 15 của người dùng và 4 nền bổ sung sau khảo sát), tracker `paper-vlm/plan.md` chia 3 session và chế độ `CV_PROJECT` trong các script (DEC-034). Tải 19 nguồn vào `paper-vlm/papers/<NN-group>/<slug>/`; tạo sẵn `results/<NN-group>/` và `paper-vlm-result/` cho từng session; khảo sát ở `paper-vlm/survey.md`.
+
 ## 2026-11-30 — Bàn giao lại MobileNetV2, EfficientNet và ConvNeXt
 
 - FACT: P1.12–P1.14 đã qua hai cổng nguồn và kiểm dạy lại. Khôi phục ký hiệu/cross-reference MobileNetV2, dòng công bố và nhấn mạnh trong bảng EfficientNet, tác giả/bảng/số mũ và ảnh lộ trình ConvNeXt từ PDF gốc đã chốt SHA-256.
@@ -313,6 +317,10 @@
 ## 2026-11-30 — Trích xuất và kiểm cổng A Session 1 paper-vlm
 
 - FACT: sinh 7 bản Markdown nguồn; ViT qua cổng A sau khi sửa tham chiếu và phục hồi hai đồ thị từ PDF. V1.2–V1.7 chưa qua vì có sai lệch xác định được; bằng chứng lưu theo từng paper (Q-016). Không viết hay build bản giải thích.
+
+## 2026-12-01 — Cổng A iBOT, DINOv2, Registers (paper-vlm)
+
+- FACT: đối chiếu toàn bộ 29/32/21 trang với PDF gốc và sửa extraction bằng errata (117/48/46 mục trong `scripts/paper_errata.json`): tham chiếu bảng/hình, tác giả, Algorithm 1 iBOT, chữ đậm/gạch dưới trong bảng, hình cắt từ PDF. Cả ba `pass`; V1.6 ADE20K và V1.7 DINOv3 vẫn `fail`. Chưa mở Research/Editorial.
 
 ## 2026-11-30 — Viết lại R-CNN, Fast R-CNN và Faster R-CNN
 
@@ -357,3 +365,67 @@
 
 - FACT: P3.7 giải thích cache và relative position qua hai đoạn câu; P3.8 lần theo thứ tự dự đoán và hai luồng qua “New York is a city”; P3.9 phân biệt từ được generator điền với token thực sự bị thay. Cổng A/B và kiểm dạy lại đều đạt; lint 0 lỗi/0 cảnh báo; đã xem đủ 10/9/9 trang.
 - FACT: Errata LaTeXML cho ba nguồn; hỗ trợ giữ các mảnh bảng PDF liên trang trước một caption. Đã chạy converter trên ba nguồn và smoke kiểm cả hai engine. Bàn giao `5-Transformer-XL.pdf`, `6-XLNet.pdf`, `9-ELECTRA.pdf`; dời GPT-3 và T5 sang số 7 và 8 theo năm công bố, nội dung không đổi. Đã so từng byte cả chín cặp; tiếp theo P4.1 Adam.
+
+## 2026-12-09 — Bàn giao Adam và Layer Normalization
+
+- FACT: P4.1 theo hai chuỗi gradient để giải thích cỡ bước và bias correction, tách thí nghiệm khỏi bảo đảm hội tụ. P4.2 dùng hai mẫu để phân biệt trục Layer Normalization và Batch Normalization, rồi nối sang từng bước của RNN. Cả hai đạt cổng A/B và kiểm dạy lại.
+- FACT: Lint 0 lỗi cho cả hai, 28/8 cảnh báo có lý do. Đã kiểm đủ 12/11 trang và so từng byte hai cặp PDF bàn giao với bản build/bản gốc. Bản trích xuất đã sửa riêng theo PDF nguồn; converter đã chạy trên cả hai và smoke kiểm cả hai engine.
+
+## 2026-12-09 — Bàn giao AdamW và RoFormer
+
+- FACT: P4.3 phân biệt khoản phạt L2 và phần co ngoài gradient qua hai trọng số; P4.4 dùng hai mũi tên để giải thích vì sao phép xoay cho điểm theo độ lệch vị trí có hướng. Cả hai đạt cổng A/B và kiểm dạy lại.
+- FACT: Khôi phục thuật toán, cụm hình và tiêu đề bảng theo PDF nguồn. Converter chạy thành công cho hai paper; smoke HTML và PDF không đổi bản trích xuất đối chứng. Lint 0 lỗi, 23/9 cảnh báo có lý do; kiểm đủ 13/11 trang và so từng byte hai cặp PDF bàn giao.
+
+## 2026-12-10 — Bàn giao GLU Variants Improve Transformer
+
+- FACT: P4.5 dùng ví dụ hai danh sách (cổng và giá trị) để tách việc "qua hay không" khỏi "giá trị được đi tiếp" trong FFN, rồi nối sang năm công thức. Đạt cổng A/B và kiểm dạy lại.
+- FACT: Đối chiếu 38 hàng bảng của `paper.md` với PDF bằng script và trang render; bốn hình tự vẽ (luồng dữ liệu, hàm cổng, log-perplexity, chênh lệch điểm fine-tuning). Lint 0 lỗi/0 cảnh báo; kiểm đủ 10 trang. Bản giải thích chép vào `final_result/` với số 4 trong nhóm 04 (nay là số 5 sau khi giao RMSNorm); RoFormer nay là số 6.
+
+## 2026-12-10 — Bàn giao RMSNorm
+
+- FACT: P4.6 dùng vector (1, 7, 1, 7) để tách phép dịch (trừ trung bình) khỏi phép co (chia cho RMS) của LayerNorm; chạy cùng ví dụ qua bất biến co giãn, gradient theo trọng số và pRMSNorm. Đạt cổng A/B và kiểm dạy lại.
+- FACT: Cổng A tìm ra 3 lệch của HTML so với PDF (số bảng Transformer, số hình CIFAR-10, số 0 đệm trong bảng 10); đã thêm errata `rmsnorm` và tạo lại `paper.md`. Công thức gradient kiểm bằng số; hai mô phỏng và bốn hình tự vẽ cùng ba hình nguyên bản. Lint 0 lỗi/1 cảnh báo có lý do; kiểm đủ 12 trang. Bản giải thích chép vào `final_result/` với số 4 trong nhóm 04; GLU Variants đổi thành số 5 và RoFormer thành số 6.
+
+## 2026-12-10 — Bàn giao Grouped-Query Attention (hoàn thành nhóm 4)
+
+- FACT: P4.7 dùng bốn key $(1,0)$, $(3,2)$, $(0,4)$, $(2,2)$ để so ba cách chia bộ nhớ key value (mỗi head một bộ, hai nhóm, một bộ chung), rồi nối sang uptraining bằng lấy trung bình và việc chọn số nhóm. Đạt cổng A/B và kiểm dạy lại.
+- FACT: Cổng A tìm ra HTML LaTeXML biến hình 3 đến 6 thành chữ rời (không có ảnh) và làm hỏng khối tác giả và footnote; đã thêm errata `html_pdf_figure_crops` và văn bản cho `grouped-query-attention`, tạo lại `paper.md`. Dữ liệu đồ thị lấy từ pgfplots trong `source.tar.gz`. Đọc thêm Shazeer (2019), Llama 2 và Mistral 7B để kiểm claim ngoài paper. Lint 0 lỗi/2 cảnh báo có lý do; kiểm đủ 10 trang. Bản giải thích chép vào `final_result/` với số 6 trong nhóm 04; RoFormer nay là số 7. Nhóm 4 hoàn thành 7/7.
+
+## 2026-12-14 — Bàn giao ViT, Swin Transformer và MoCo (nhóm 5 đạt 3/12)
+
+- FACT: Lô P5.1–P5.3 đạt cổng A/B và kiểm dạy lại; lint cả ba 0 lỗi (28/16/1 cảnh báo có lý do); PDF 15/13/13 trang đã xem đủ. `final_result/` nhóm 05 đánh số theo năm xuất bản: `1-MoCo.pdf` (CVPR 2020), `2-ViT.pdf` và `3-Swin Transformer.pdf` (đồng năm 2021, ViT trước theo thứ tự ID); cả ba cặp explain/original khớp SHA-256 với nguồn.
+- FACT: ViT áp errata E1–E3 vào `scripts/paper_errata.json` và tạo lại `paper.md` (crop hình từ PDF đã cấu hình sẵn). Swin: errata E1–E6 mới ở mức đề xuất, các bảng được phiên âm từ PDF trong research. MoCo không cần errata chặn nội dung.
+- FACT: Ba paper chạy song song bằng lane sub-agent `reviewer` trong ba folder kết quả riêng; lane `task` mặc định lỗi 401 không dùng được.
+
+## 2026-12-14 — Áp errata Swin tại converter (đóng lệch cổng A P5.2)
+
+- FACT: Errata E1–E6 của Swin đã vào `scripts/paper_errata.json` (khoá `swin-transformer`) và `paper.md` được tạo lại; header ghi đủ 9 chỗ sửa gồm Bảng 1 thành bảng Markdown, Bảng 7 chuyển sau Appendix A1, header Bảng 2(c)/3 gộp một hàng, số mũ kích thước khôi phục dạng $224^2$. Trước khi tạo lại, mô phỏng áp tuần tự 9 entry trên bản cũ khớp toàn bộ count.
+- FACT: Cổng B và kiểm dạy lại giữ nguyên: bản publish không sửa (SHA-256 chốt cổng B khớp file hiện tại), cổng B đối chiếu trực tiếp với PDF; fingerprint `paper.md` mới và ghi chú tích hợp ở mục 1 của `swin-transformer.research.md`.
+
+## 2026-12-14 — Mở rộng backlog thêm 20 paper và đánh số lại theo thứ tự năm (DEC-035)
+
+- FACT: Thêm 20 paper vào `papers.md` và `plan.md` ở trạng thái `planned`: ALIGN, Flamingo, SigLIP, Florence-2 (Section 9); FCN (Section 2); ELMo (Section 3); DINOv2 (Section 5); StyleGAN, VQ-GAN, DALL-E (Section 6); PaLM (Section 7); PPO, Constitutional AI (Section 8); Generative Agents, Self-RAG (Section 10); DeepSeekMoE (Section 15); RWKV (Section 18); DataComp-LM (Section 19); Qwen-VL, Molmo (Section 20).
+- FACT: Chèn theo thứ tự năm trong từng section và đánh số lại ID từ điểm chèn; entry trùng Mamba nay là P7.5 = P18.2. Section 2 còn 11/12 và Section 3 còn 9/10 (FCN, ELMo chưa làm); `final_result` nhóm 02 và 03 đã dời số tương ứng.
+- FACT: `fetch_papers.py --arxiv-src` tải 20/20 bản gốc đạt (`siglip` chỉ có PDF); `--dry-run` exit 0: 154 unique papers (155 entries) — lệch 1 là entry trùng Mamba dùng chung một folder.
+
+## 2026-12-14 — Hoàn thành SimCLR, BYOL, DINO (P5.4–P5.6)
+
+- FACT: Ba paper đạt Definition of Done: cổng A/B và kiểm dạy lại `pass` cho cả ba (sau khi áp errata tại converter), lint 0 lỗi (48/12/58 cảnh báo có lý do), PDF 11/12/15 trang đã xem đủ, kiểm chứng toàn chuỗi độc lập (fingerprint, số văn xuôi đối chiếu PDF) không phát hiện sai lệch chưa phân loại.
+- FACT: Errata đã áp vào `scripts/paper_errata.json` và tạo lại `paper.md`: SimCLR 3 entry (số hình phụ lục), BYOL 6 entry (rác HTML), DINO 46 entry sẵn có (tách entry #24 thành 4 entry ngắn; dedup phụ lục 2061→1292 dòng, crop 13 hình). Bài học P5.6: bước khôi phục số trích dẫn chạy trước errata nên `find` phải dùng số tham chiếu dạng PDF.
+- FACT: `final_result/` nhóm 05 đánh số lại theo DEC-032: 1-MoCo, 2-SimCLR, 3-BYOL, 4-ViT, 5-Swin Transformer, 6-DINO (cả bản gốc và bản giải thích). Tổng bàn giao 47/154; nhóm 5 đạt 6/12, tiếp theo P5.7 VICReg.
+
+## 2026-12-14 — Recheck P5.4–P5.6 (SimCLR, BYOL, DINO): số liệu + dễ hiểu
+
+- FACT: Audit độc lập cả ba bản publish (mọi số đối chiếu research + paper gốc; đọc dễ hiểu lần dùng đầu theo `prompt.md` §3–5). Trị số headline đúng ở cả ba; phát hiện lỗi ngữ cảnh/thuật ngữ phải sửa trước khi coi là chuẩn.
+- Sửa SimCLR: câu transfer §6 làm rõ tập augmentation của giai đoạn fine-tune chỉ cắt+lật (80,4/95,4 vs 78,4/94,2); bullet đầu ghi rõ cấu hình 4×/1000 epochs của 76,5 và 85,8; ghi τ=10 cho cấu hình không chuẩn hoá 57,2. Bổ gloss cosine similarity, ReLU, MLP, average pooling, ablation, gradient, eigenvalue/t-SNE.
+- Sửa BYOL: §1 bỏ sai “positive đối chứng” thành bỏ negative pair (giữ cặp hai biến thể cùng ảnh); chú thích hình phân biệt baseline giám sát chuẩn paper trích với cột RandAugment tự huấn luyện; đoạn độ sâu ghi rõ ngoại lệ rms so với baseline đã công bố mở rộng; ghi chú paper in 94,8/94,9 lệch 0,1 theo hai bảng. Bổ gloss gradient, top-1, pooling, ReLU, histogram, mIoU/AP50/rms.
+- Sửa DINO: ô Pred. hàng 6 Table 7 sang “có”; bỏ khẳng định thắng supervised “mọi mức khó” (Paris khó 34,4 < 37,2, thắng 3/4 mức); hiệu multi-crop suy ra đúng 1,8–4,8 điểm và BYOL+multi-crop tốt đầu huấn luyện rồi suy giảm; gắn lại bối cảnh bảy chế độ của Average Δ 5,6/2,4 (Table 10); sửa ngưỡng nhiệt độ giáo viên (tới 0,06 vẫn học được) và ký hiệu P×P. Bổ gloss feature, patch/token, MLP, ℓ2, SGD, CE/MSE/INCE, GeM, whitening.
+- FACT: Cổng B recheck pass cho mệnh đề bị chạm, ghi trong research từng paper kèm SHA-256 mới; lint 0 lỗi cả ba (SimCLR 53 warn, BYOL 20 warn, DINO 67 warn, có lý do trong lint-report); build lại PDF (SimCLR 11 trang, BYOL 12 trang, DINO 15 trang), kiểm tra text layer và render trang, chép vào `final_result/paper_explain/05-vit-self-supervised-vision/` (2-SimCLR, 3-BYOL, 6-DINO).
+- FACT: `plan.md` bảng Phase sửa Section 5 từ 3/12 thành 6/12 cho khớp tracker (số cũ đã stale).
+
+## 2026-12-14 — Hoàn thành VICReg, Barlow Twins, MAE (P5.7–P5.9)
+
+- FACT: Ba paper đạt Definition of Done theo workflow đầy đủ (cổng A đối chiếu toàn bộ `paper.md` + hình với `paper.pdf`, Research có sổ số liệu và claim registry đã verified, Editorial một lượt, kiểm dạy lại, cổng B từng mệnh đề): lint 0 lỗi (VICReg 1 warn, Barlow Twins 22 warn, MAE 25 warn, đều có lý do chấp nhận), PDF 12/13/14 trang đã build và xem contact-sheet toàn bộ, không trang trắng, bảng/hình nguyên vẹn.
+- FACT: Errata đã áp vào `scripts/paper_errata.json` và tái tạo `paper.md`: VICReg E1–E3 (bảng rỗng sau Abstract, khối Algorithm 1 bị lặp hai lần, tham chiếu “Appendix ??” chưa giải quyết giữ nguyên dấu vết), Barlow Twins D1 (nhãn footnote thừa “affiliationnotice:”), MAE E-A1, E-A2a–l (12 tham chiếu bảng mất số panel), E-A3 (bảng baseline ViT-L lệch hàng đầu rỗng). Header cả ba `paper.md` không còn cảnh báo errata không khớp; SHA-256 mới ghi trong research từng paper. Lưu ý: find của errata phải neo trên bản md tiền-assemble vì converter gộp các dòng trống liên tiếp khi xuất file.
+- FACT: Paper tự không nhất quán đã ghi trong research, không “sửa” ý nguồn: VICReg in “60,4” bằng dấu phẩy ở Bảng 3, header Bảng 12 là 16834 mâu thuẫn văn bản 16384, `scale=(0.08, 0.1)` mâu thuẫn dải crop 0.08–1.0 trong câu văn; publish dùng dải crop của câu văn và tránh số chiều cột cuối của Bảng 12.
+- FACT: `final_result/` nhóm 05 thêm 7-Barlow Twins (ICML 2021), 8-VICReg (ICLR 2022), 9-MAE (CVPR 2022) theo DEC-032 — năm kỷ yếu chính thức, hoà năm giữ thứ tự ID trong `plan.md`; cả bản gốc và bản giải thích, SHA-256 khớp bản trong `papers/`/`results/`. Tổng bàn giao 50/154; nhóm 5 đạt 9/12, tiếp theo P5.10 BEiT.

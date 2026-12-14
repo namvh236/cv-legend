@@ -22,25 +22,41 @@
 | P1.13 | EfficientNet | `../results/01-cnn-deeplearning/efficientnet/efficientnet.md` | 2026-11-30 (viết lại) |
 | P1.14 | A ConvNet for the 2020s (ConvNeXt) | `../results/01-cnn-deeplearning/convnext/convnext.md` | 2026-11-30 (viết lại) |
 | P2.1 | Rich Feature Hierarchies for Accurate Object Detection and Semantic Segmentation (R-CNN) | `../results/02-object-detection-segmentation/r-cnn/r-cnn.md` | 2026-11-30 (viết lại) |
-| P2.2 | Fast R-CNN | `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.md` | 2026-11-30 (viết lại) |
-| P2.3 | Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks | `../results/02-object-detection-segmentation/faster-r-cnn/faster-r-cnn.md` | 2026-11-30 (viết lại) |
-| P2.4 | You Only Look Once: Unified, Real-Time Object Detection (YOLO) | `../results/02-object-detection-segmentation/yolo/yolo.md` | 2026-12-01 (viết lại) |
-| P2.5 | U-Net: Convolutional Networks for Biomedical Image Segmentation | `../results/02-object-detection-segmentation/u-net/u-net.md` | 2026-12-01 (viết lại) |
-| P2.6 | Feature Pyramid Networks for Object Detection | `../results/02-object-detection-segmentation/fpn/fpn.md` | 2026-12-01 (viết lại) |
-| P2.7 | Focal Loss for Dense Object Detection (RetinaNet) | `../results/02-object-detection-segmentation/retinanet/retinanet.md` | 2026-11-17 |
-| P2.8 | Mask R-CNN | `../results/02-object-detection-segmentation/mask-r-cnn/mask-r-cnn.md` | 2026-11-17 |
-| P2.9 | Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation (DeepLabv3+) | `../results/02-object-detection-segmentation/deeplabv3-plus/deeplabv3-plus.md` | 2026-11-17 |
-| P2.10 | End-to-End Object Detection with Transformers (DETR) | `../results/02-object-detection-segmentation/detr/detr.md` | 2026-11-20 |
-| P2.11 | Segment Anything | `../results/02-object-detection-segmentation/segment-anything/segment-anything.md` | 2026-11-20 |
+| P2.3 | Fast R-CNN | `../results/02-object-detection-segmentation/fast-r-cnn/fast-r-cnn.md` | 2026-11-30 (viết lại) |
+| P2.4 | Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks | `../results/02-object-detection-segmentation/faster-r-cnn/faster-r-cnn.md` | 2026-11-30 (viết lại) |
+| P2.5 | You Only Look Once: Unified, Real-Time Object Detection (YOLO) | `../results/02-object-detection-segmentation/yolo/yolo.md` | 2026-12-01 (viết lại) |
+| P2.6 | U-Net: Convolutional Networks for Biomedical Image Segmentation | `../results/02-object-detection-segmentation/u-net/u-net.md` | 2026-12-01 (viết lại) |
+| P2.7 | Feature Pyramid Networks for Object Detection | `../results/02-object-detection-segmentation/fpn/fpn.md` | 2026-12-01 (viết lại) |
+| P2.8 | Focal Loss for Dense Object Detection (RetinaNet) | `../results/02-object-detection-segmentation/retinanet/retinanet.md` | 2026-11-17 |
+| P2.9 | Mask R-CNN | `../results/02-object-detection-segmentation/mask-r-cnn/mask-r-cnn.md` | 2026-11-17 |
+| P2.10 | Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation (DeepLabv3+) | `../results/02-object-detection-segmentation/deeplabv3-plus/deeplabv3-plus.md` | 2026-11-17 |
+| P2.11 | End-to-End Object Detection with Transformers (DETR) | `../results/02-object-detection-segmentation/detr/detr.md` | 2026-11-20 |
+| P2.12 | Segment Anything | `../results/02-object-detection-segmentation/segment-anything/segment-anything.md` | 2026-11-20 |
 | P3.1 | Neural Machine Translation by Jointly Learning to Align and Translate (Bahdanau Attention) | `../results/03-attention-transformer-nlp/neural-machine-translation-by-jointly-learning-to-align-and-translate/neural-machine-translation-by-jointly-learning-to-align-and-translate.md` | 2026-12-01 (viết lại) |
 | P3.2 | Attention Is All You Need (Transformer) | `../results/03-attention-transformer-nlp/attention-is-all-you-need/attention-is-all-you-need.md` | 2026-12-01 (viết lại) |
-| P3.3 | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | `../results/03-attention-transformer-nlp/bert/bert.md` | 2026-12-01 (viết lại) |
-| P3.4 | Language Models are Unsupervised Multitask Learners (GPT-2) | `../results/03-attention-transformer-nlp/gpt-2/gpt-2.md` | 2026-12-01 (viết lại) |
-| P3.5 | Language Models are Few-Shot Learners (GPT-3) | `../results/03-attention-transformer-nlp/gpt-3/gpt-3.md` | 2026-12-01 (viết lại) |
-| P3.6 | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5) | `../results/03-attention-transformer-nlp/t5/t5.md` | 2026-12-01 (viết lại) |
-| P3.7 | Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context | `../results/03-attention-transformer-nlp/transformer-xl/transformer-xl.md` | 2026-12-01 |
-| P3.8 | XLNet: Generalized Autoregressive Pretraining for Language Understanding | `../results/03-attention-transformer-nlp/xlnet/xlnet.md` | 2026-12-01 |
-| P3.9 | ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators | `../results/03-attention-transformer-nlp/electra/electra.md` | 2026-12-01 |
+| P3.4 | BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding | `../results/03-attention-transformer-nlp/bert/bert.md` | 2026-12-01 (viết lại) |
+| P3.5 | Language Models are Unsupervised Multitask Learners (GPT-2) | `../results/03-attention-transformer-nlp/gpt-2/gpt-2.md` | 2026-12-01 (viết lại) |
+| P3.6 | Language Models are Few-Shot Learners (GPT-3) | `../results/03-attention-transformer-nlp/gpt-3/gpt-3.md` | 2026-12-01 (viết lại) |
+| P3.7 | Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer (T5) | `../results/03-attention-transformer-nlp/t5/t5.md` | 2026-12-01 (viết lại) |
+| P3.8 | Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context | `../results/03-attention-transformer-nlp/transformer-xl/transformer-xl.md` | 2026-12-01 |
+| P3.9 | XLNet: Generalized Autoregressive Pretraining for Language Understanding | `../results/03-attention-transformer-nlp/xlnet/xlnet.md` | 2026-12-01 |
+| P3.10 | ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators | `../results/03-attention-transformer-nlp/electra/electra.md` | 2026-12-01 |
+| P4.1 | Adam: A Method for Stochastic Optimization | `../results/04-optimization-transformer-blocks/adam/adam.md` | 2026-12-09 |
+| P4.2 | Layer Normalization | `../results/04-optimization-transformer-blocks/layer-normalization/layer-normalization.md` | 2026-12-09 |
+| P4.3 | Decoupled Weight Decay Regularization (AdamW) | `../results/04-optimization-transformer-blocks/adamw/adamw.md` | 2026-12-09 |
+| P4.4 | RoFormer: Enhanced Transformer with Rotary Position Embedding (RoPE) | `../results/04-optimization-transformer-blocks/rope/rope.md` | 2026-12-09 |
+| P4.5 | GLU Variants Improve Transformer | `../results/04-optimization-transformer-blocks/glu-variants-improve-transformer/glu-variants-improve-transformer.md` | 2026-12-10 |
+| P4.6 | Root Mean Square Layer Normalization (RMSNorm) | `../results/04-optimization-transformer-blocks/rmsnorm/rmsnorm.md` | 2026-12-10 |
+| P4.7 | GQA: Training Generalized Multi-Query Transformer Models from Multi-Head Checkpoints (GQA) | `../results/04-optimization-transformer-blocks/grouped-query-attention/grouped-query-attention.md` | 2026-12-10 |
+| P5.1 | An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale (ViT) | `../results/05-vit-self-supervised-vision/vit/vit.md` | 2026-12-14 |
+| P5.2 | Swin Transformer: Hierarchical Vision Transformer Using Shifted Windows | `../results/05-vit-self-supervised-vision/swin-transformer/swin-transformer.md` | 2026-12-14 |
+| P5.3 | Momentum Contrast for Unsupervised Visual Representation Learning (MoCo) | `../results/05-vit-self-supervised-vision/moco/moco.md` | 2026-12-14 |
+| P5.4 | A Simple Framework for Contrastive Learning of Visual Representations (SimCLR) | `../results/05-vit-self-supervised-vision/simclr/simclr.md` | 2026-12-14 |
+| P5.5 | Bootstrap Your Own Latent (BYOL) | `../results/05-vit-self-supervised-vision/byol/byol.md` | 2026-12-14 |
+| P5.6 | Emerging Properties in Self-Supervised Vision Transformers (DINO) | `../results/05-vit-self-supervised-vision/dino/dino.md` | 2026-12-14 |
+| P5.7 | VICReg: Variance-Invariance-Covariance Regularization for Self-Supervised Learning | `../results/05-vit-self-supervised-vision/vicreg/vicreg.md` | 2026-12-14 |
+| P5.8 | Barlow Twins: Self-Supervised Learning via Redundancy Reduction | `../results/05-vit-self-supervised-vision/barlow-twins/barlow-twins.md` | 2026-12-14 |
+| P5.9 | Masked Autoencoders Are Scalable Vision Learners (MAE) | `../results/05-vit-self-supervised-vision/mae/mae.md` | 2026-12-14 |
 
 ## Insights đã xác nhận (cross-paper)
 
@@ -79,5 +95,22 @@
 - FACT — Transformer-XL: trên WikiText-103, với 10% vị trí khó nhất, RECL 900 so với 500 của QRNN cùng nhóm 151M; RECL 700 so 128 của Transformer cơ bản thuộc nhóm 128M khác. Hai nhóm dùng mốc chung khác nhau; không lấy 900 chia 128. Nguồn: `../results/03-attention-transformer-nlp/transformer-xl/transformer-xl.research.md`, PDF Table 8 và App C.
 - FACT — XLNet: cùng dữ liệu Wiki+Books, RACE 77,4 so 75,1 của BERT; cùng corpus không bảo đảm cùng FLOPs. Trong ablation riêng của XLNet, bỏ bộ nhớ theo segment giảm 1,11 điểm RACE và 0,83 điểm F1 SQuAD 2.0. Nguồn: `../results/03-attention-transformer-nlp/xlnet/xlnet.research.md`, PDF Tables 1 và 6.
 - FACT — ELECTRA: trên GLUE dev, Small đạt 79,9 so 75,1 của BERT-Small cùng 14 triệu tham số và 1,4×10^18 train FLOPs. Trong ablation riêng, chỉ chấm RTD tại các vị trí đã che làm điểm 85,0 giảm còn 82,4, trong khi thay `[MASK]` bằng mẫu generator trong bài MLM chỉ tăng 82,2 lên 82,4. Không dùng các mức tăng làm phép phân rã cộng được. Nguồn: `../results/03-attention-transformer-nlp/electra/electra.research.md`, PDF Tables 1 và 5.
+- FACT — Adam: trên logistic regression MNIST, sau 45 lượt qua dữ liệu, training cost xấp xỉ 0,255 với Adam, 0,265 với SGD Nesterov và 0,46 với AdaGrad. Đây không phải lỗi test. Nguồn: `../results/04-optimization-transformer-blocks/adam/adam.research.md`, Fig. 1 trái.
+- FACT — Layer Normalization: so với lần chạy lại cùng mô hình order-embeddings trên MSCOCO, LN nâng Recall@1 từ 46,6 lên 48,5 khi truy hồi caption và từ 37,8 lên 38,9 khi truy hồi ảnh, trung bình trên 5 tập test. Nguồn: `../results/04-optimization-transformer-blocks/layer-normalization/layer-normalization.research.md`, Table 2.
+- FACT — AdamW: lịch của paper nhân cả bước theo gradient lẫn số hạng decay; decay không đi vào hai moment. Trong lượt CIFAR-10 với ResNet 26 2x96d, 1800 epoch, lỗi Top-1 tốt nhất đọc xấp xỉ 3,55% (Adam với L2) và 3,12% (AdamW); không đồng nhất các số đọc đồ thị với tuyên bố giảm tương đối 15% của tác giả. Nguồn: `../results/04-optimization-transformer-blocks/adamw/adamw.research.md`, Algorithm 2, Fig. 3, §4.4.
+- FACT — RoFormer: trên CAIL2019-SCM, RoFormer tăng accuracy test từ 68,29% ở độ dài cắt 512 lên 69,79% ở 1024. Bảng không báo WoBERT-1024 nên không dùng chênh lệch 1,50 điểm làm so sánh với WoBERT cùng độ dài. Nguồn: `../results/04-optimization-transformer-blocks/rope/rope.research.md`, Table 5.
+- FACT — GLU Variants: trên T5 cỡ base cùng số tham số, log-perplexity heldout sau 524.288 bước là 1,633 (GEGLU) và 1,636 (SwiGLU) so với 1,677 của FFN ReLU; mỗi số là một lần chạy, độ lệch chuẩn chỉ đo ở 65.536 bước (0,003 đến 0,010). Score Average của paper không tái tạo được từ các cột con (GLUE ReLU: 83,80 in so với 84,50 tính lại; hàng T5 khớp 83,28). Nguồn: `../results/04-optimization-transformer-blocks/glu-variants-improve-transformer/glu-variants-improve-transformer.research.md`, PDF Table 1 và Table 2.
+- FACT — RMSNorm: thời gian giảm của RMSNorm so với LayerNorm là 6,9% đến 40,8% trong bảy thiết lập (RMSNorm riêng); khoảng 7% đến 64% của abstract gộp cả pRMSNorm (63,9% ở order-embedding). Trong cùng bảng, RMSNorm loại bỏ 21,9% đến 85,7% phần thời gian LayerNorm thêm vào so với baseline (số tự tính). Paper viết CIFAR-10 RMSNorm vượt baseline 0,013% trong khi bảng cho 8,96% trừ 8,83% bằng 0,13 điểm phần trăm. Nguồn: `../results/04-optimization-transformer-blocks/rmsnorm/rmsnorm.research.md`, PDF Tables 2 đến 4, 6, 8, 10.
+
+- FACT — GQA: trên T5 XXL uptrained 5%, điểm trung bình (bảy tập) là 47,1 cho GQA-8, 47,2 cho MHA và 46,6 cho MQA; thời gian mỗi mẫu 0,28; 1,51 và 0,24 giây (bảng 1). Theo số nhóm (T5 XXL, đầu vào 2048, đầu ra 512) thời gian là 0,489 giây ở 1 nhóm, 0,514 ở 8 nhóm và 2,531 ở 64 nhóm (MHA); chất lượng không được đo theo số nhóm. Trung bình in của MQA-XXL (46,6) không tái tạo được từ bảy cột của nó (46,76 tính lại); ghi đơn vị thời gian ở hình 3 là ms còn bảng 1 là s. Nguồn: `../results/04-optimization-transformer-blocks/grouped-query-attention/grouped-query-attention.research.md`, PDF bảng 1 và hình 3 đến 6 (dữ liệu pgfplots từ `source.tar.gz`).
+- FACT — ViT: chênh lệch ViT-Large trừ ViT-Base tự tính lại từ bảng phụ lục C (fine-tune ImageNet ở 384) là −1,38 / +1,18 / +2,97 điểm phần trăm theo ba tập pre-train ImageNet / ImageNet-21k / JFT-300M: mô hình lớn chỉ hơn khi dữ liệu pre-train đủ lớn. Nguồn: `../results/05-vit-self-supervised-vision/vit/vit.research.md`, mục 4 và 7.
+- FACT — Swin: ở stage 1 (C=96, đầu vào 224²), attention toàn cục tốn 2,0038G MAC so với 0,1451G của attention cửa sổ 7×7 theo phép đếm của paper (tự tính); cyclic shift giữ nguyên số cửa sổ đã batch, trong khi đệm ngây thơ cửa sổ dịch ở ví dụ 8×8 gấp 2,25 lần số cửa sổ. Nguồn: `../results/05-vit-self-supervised-vision/swin-transformer/swin-transformer.research.md`, mục 4.2 và 4.6.
+- FACT — MoCo: queue 65536 khóa bằng 256 batch kích thước 256; momentum 0,999 có trễ đặc trưng khoảng 999 bước (tự tính), đổi lấy tính nhất quán của encoder tạo khóa so với khóa cũ trong queue. Các điểm downstream tách theo giao thức: linear đóng băng trên ImageNet khác fine-tune trên VOC/COCO. Nguồn: `../results/05-vit-self-supervised-vision/moco/moco.research.md`, mục 4.
+- FACT — SimCLR: thành phần biến đổi ảnh là điểm quyết định (ghép cắt ngẫu nhiên với đổi màu mạnh), đầu chiếu phi tuyến chỉ dùng lúc huấn luyện để bảo vệ biểu diễn của encoder, và batch lớn + huấn luyện dài cùng nâng chất lượng không nhãn; bản publish ghi nhận khẳng định của abstract về so với supervised ở 1% nhãn không có hàng đối chứng trực tiếp trong bảng nên không dùng. Nguồn: `../results/05-vit-self-supervised-vision/simclr/simclr.research.md`, mục 2 và 5.
+- FACT — BYOL: học không cần cặp âm nếu có predictor và target EMA dừng gradient; ablation của paper cho τ=0,99 đạt 72,5% linear ImageNet trong khi τ=1 (target đóng băng trong nhịp) rơi xuống 18,8%, còn bỏ predictor/EMA thì sụp đổ — chính các ablation này gánh vai trò chống collapse thay cho negative pairs. Nguồn: `../results/05-vit-self-supervised-vision/byol/byol.research.md`, mục 2 và 5.
+- FACT — DINO: feature của ViT học bằng self-distillation không nhãn dùng được ngay với k-NN (ViT-S/8 đạt 78,3% ImageNet) và attention của nó bám theo vật thể chính dù không có mặt nạ phân đoạn; centering và sharpening là hai lực đối kháng giữ phân bố của giáo viên khỏi đều quá hoặc nhọn một chiều. Nguồn: `../results/05-vit-self-supervised-vision/dino/dino.research.md`, mục 2 và 5.
+- FACT — VICReg: trên ImageNet linear evaluation với ResNet-50 huấn luyện trước 1000 epochs, VICReg đạt 73,2% top-1 / 91,1% top-5; ở ablation 100 epochs, chỉ invariance+variance đạt 57,5% rồi đủ ba số hạng mới lên 68,6% — không ghép hai mốc epoch thành một ablation. Nguồn: `../results/05-vit-self-supervised-vision/vicreg/vicreg.research.md`.
+- FACT — Barlow Twins: linear evaluation ResNet-50 đạt 73,2% top-1, và ở bán giám sát với 1% nhãn đạt 55,0% top-1 (cao nhất bảng so sánh) nhưng với 10% nhãn là 69,7%, thấp hơn SwAV 70,2% — thứ hạng phụ thuộc tỉ lệ nhãn. Nguồn: `../results/05-vit-self-supervised-vision/barlow-twins/barlow-twins.research.md`.
+- FACT — MAE: masking 75% cho linear probing ImageNet 73,5% so với 54,6% ở masking 10% (cùng thí nghiệm tỉ lệ mask); bỏ patch đã mask khỏi encoder đồng thời nâng linear probing 59,6% lên 73,5% trong một ablation riêng. Nguồn: `../results/05-vit-self-supervised-vision/mae/mae.research.md`.
 
 ## Comparisons đã xác nhận

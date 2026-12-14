@@ -389,3 +389,27 @@ Decision:
 Reason: Người dùng thấy bản Explain dồn nhiều thuật ngữ, Việt hóa khó hiểu và đổi cách gọi. Chuẩn mới là “If I cannot teach it, I don't understand it.”
 Evidence: `prompt.md` §3–6 và `guide.md` §2.4. Smoke render 5 tài liệu workflow, giữ thứ tự 12 bước. Ví dụ ResNet trong bản tạm lint 0 error, không L-29; PDF giữ dấu mốc in đậm sau ví dụ.
 Impact: Chuẩn Editorial, runbook và tài liệu hướng dẫn. Không đổi code, paper, Markdown/PDF đã xuất bản hoặc trạng thái backlog.
+
+## DEC-034 — Project riêng `paper-vlm` với backlog, tracker và thư mục kết quả riêng
+
+Date: 2026-11-30
+Decision:
+- Danh sách 15 paper cho dự án DINOv3 nằm ở `research-guide-loop/paper-vlm.md` (nguyên văn người dùng cung cấp), chia 3 session theo 3 mục của danh sách; sau khảo sát thêm 4 paper nền nên tổng 19 (session 1: 7, session 2: 7, session 3: 5). Tracker riêng `paper-vlm/plan.md` (ID `V<session>.<số>`, V1.1–V3.5); nguồn ở `paper-vlm/papers/<NN-group>/<slug>/`, sản phẩm ở `paper-vlm/results/<NN-group>/<slug>/`, bản giao cuối ở `paper-vlm/paper-vlm-result/{paper_explain,paper_original}/<NN-group>/<##>-<Tên>.pdf`, trong đó `<##>` là thứ tự đọc toàn cục 01–19 (không theo năm xuất bản như DEC-032). Ba nhóm: `01-foundations-patch-features`, `02-continued-pretraining-domain-shift`, `03-relational-anchors-controls`. Khảo sát độ phủ và độ khó ở `paper-vlm/survey.md`. Không sửa `papers.md`, `plan.md` chính hay `prompt.md`.
+- Bốn paper bổ sung (người dùng đồng ý thêm các bài thực sự cần thiết): Vision Transformers Need Registers (05), ADE20K (06), Self-Supervised Models are Continual Learners (08), LoRA (11). Chọn theo khảo sát: các khái niệm này được paper trong danh sách giả định nhưng không bài nào dạy.
+- Script nhận biến môi trường `CV_PROJECT=paper-vlm` để đổi gốc `papers/`, `results/` và tracker; không đặt biến thì hành vi cũ giữ nguyên. Quy trình, cổng A/B, kiểm dạy lại, Definition of Done và `prompt.md` áp dụng như cũ.
+- ViT, DINO, iBOT cũng nằm trong backlog chính (P5.1, P5.6, P5.11, vẫn `planned`); bản trong `paper-vlm/` là bản độc lập, không đổi trạng thái các ID đó.
+Reason: Người dùng yêu cầu xử lý các paper này vào thư mục riêng `paper-vlm`, theo workflow hiện hành.
+Evidence: `scripts/fetch_papers.py` (`PROJECT`, `PROJECT_SECTION_DIRS`, `PLAN_ROW`); `--dry-run` liệt kê 15 paper ở project và 134 ở chế độ mặc định; `paper_folder`/`result_folder` trả về đúng thư mục nhóm ở cả hai chế độ.
+Impact: Cách gọi script cho project này; backlog chính và `final_result/` không đổi.
+
+## DEC-035 — Mở rộng backlog thêm 20 paper, chèn theo thứ tự năm và đánh số lại ID
+
+Date: 2026-12-14
+Decision:
+- Thêm 20 paper vào `papers.md` và `plan.md`, tất cả ở trạng thái `planned`: Section 9 gồm ALIGN, Flamingo, SigLIP, Florence-2; Section 2 thêm FCN; Section 3 thêm ELMo; Section 5 thêm DINOv2; Section 6 thêm StyleGAN, VQ-GAN, DALL-E; Section 7 thêm PaLM; Section 8 thêm PPO và Constitutional AI; Section 10 thêm Generative Agents và Self-RAG; Section 15 thêm DeepSeekMoE; Section 18 thêm RWKV; Section 19 thêm DataComp-LM; Section 20 thêm Qwen-VL và Molmo.
+- Chèn mỗi paper theo thứ tự năm công bố trong section và đánh số lại ID từ điểm chèn; thứ tự tương đối của các paper cũ giữ nguyên, slug không đổi. Entry trùng Mamba đổi từ P7.4 = P18.1 thành P7.5 = P18.2; DEC-005 giữ nguyên hiệu lực, chỉ đổi số hiệu.
+- Section 2 và Section 3 mở lại vì FCN (P2.2) và ELMo (P3.3) chưa làm: hoàn thành hiện là 11/12 và 9/10. Các phần tử `final_result` của hai nhóm này đánh số lại theo DEC-032 (Section 2: số 2–11 thành 3–12; Section 3: số 3–9 thành 4–10, cả `paper_explain` lẫn `paper_original`).
+- Tải đủ 20 bản gốc bằng `fetch_papers.py --arxiv-src`; riêng `siglip` không có LaTeX source trên arXiv (e-print trả PDF) nên chỉ có `paper.pdf`.
+Reason: Người dùng yêu cầu bổ sung 4 paper cho nhánh Vision-Language, rà và bổ sung thêm các paper còn thiếu ở các section khác, tải bản gốc và đổi cả số thứ tự.
+Evidence: Title và URL từng paper mới đối chiếu trang arXiv gốc khi lập danh sách; `fetch_papers.py --only` tải 20/20 đạt, 0 failed; `--dry-run` toàn bộ exit 0 với kết quả 154 unique papers (155 entries); cả 20 folder `papers/` đều có `paper.pdf`.
+Impact: Tổng backlog từ 134 lên 154 paper duy nhất (135 lên 155 entry, lệch 1 do entry trùng Mamba theo DEC-005). Thay đổi ở `papers.md`, `plan.md`, `papers/`, `final_result/` nhóm 02 và 03, `results.md`, `guide.md`, `working.md`, `AGENTS.md` và ví dụ ID trong `fetch_papers.py`, `paper_to_md.py`. Không đổi nội dung guide đã bàn giao hay trạng thái của chúng; các ghi chép lịch sử trong `changelog.md` và `decisions.md` giữ nguyên ID tại thời điểm ghi.

@@ -15,6 +15,9 @@ Layout (one folder per unique paper, grouped by the papers.md section; slug come
 Then convert with scripts/paper_to_md.py → papers/<NN-group>/<slug>/paper.md + figures/.
 <NN-group> is SECTION_DIRS below, e.g. 01-cnn-deeplearning; results/<NN-group>/<slug>/ uses the same group.
 
+Separate project (e.g. CV_PROJECT=paper-vlm, DEC-034): the backlog is the project's own <PROJECT>/plan.md (rows `| V1.1 | [Title](url) | `slug` | status | note |`, V<section>.<index>),
+and papers/ and results/ live under <PROJECT>/ with the project's own group folders (PROJECT_SECTION_DIRS). All scripts honour the variable.
+
 Entries whose plan.md status is `blocked` are skipped unless named in --only.
 Exit code 1 if any download failed.
 """
@@ -22,6 +25,7 @@ Exit code 1 if any download failed.
 import argparse
 import hashlib
 import json
+import os
 import re
 import sys
 import time
@@ -31,10 +35,18 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PAPERS_MD = ROOT / "research-guide-loop" / "papers.md"
-PLAN_MD = ROOT / "research-guide-loop" / "plan.md"
-OUT = ROOT / "papers"
-RESULTS = ROOT / "results"
+PROJECT = os.environ.get("CV_PROJECT", "")  # "" = main backlog; else a separate project folder next to scripts/ (DEC-034)
+if PROJECT:
+    BASE = ROOT / PROJECT
+    PAPERS_MD = None  # the project plan.md carries title and URL itself
+    PLAN_MD = BASE / "plan.md"
+    OUT = BASE / "papers"
+    RESULTS = BASE / "results"
+else:
+    PAPERS_MD = ROOT / "research-guide-loop" / "papers.md"
+    PLAN_MD = ROOT / "research-guide-loop" / "plan.md"
+    OUT = ROOT / "papers"
+    RESULTS = ROOT / "results"
 # papers.md section number -> group folder (prefixed with the two-digit number, e.g. 01-cnn-deeplearning)
 SECTION_DIRS = {
     1: "cnn-deeplearning",
@@ -58,6 +70,14 @@ SECTION_DIRS = {
     19: "llm-open-weight-ecosystem",
     20: "multimodal-foundation-models",
 }
+# Separate projects (DEC-034): own sections (plan.md IDs V<section>.<index>), same <NN-group> layout under <PROJECT>/papers and <PROJECT>/results
+PROJECT_SECTION_DIRS = {
+    "paper-vlm": {1: "foundations-patch-features", 2: "continued-pretraining-domain-shift", 3: "relational-anchors-controls"},
+}
+if PROJECT:
+    if PROJECT not in PROJECT_SECTION_DIRS:
+        sys.exit(f"unknown CV_PROJECT {PROJECT!r}: add its sections to PROJECT_SECTION_DIRS")
+    SECTION_DIRS = PROJECT_SECTION_DIRS[PROJECT]
 UA = "Mozilla/5.0 (compatible; research-guide-loop/1.0)"
 ARXIV_DELAY = 3.0  # arXiv asks bulk clients to wait ~3 s between requests
 RETRIES = 3
@@ -66,8 +86,13 @@ TIMEOUT = 120
 ARXIV_RE = re.compile(r"^https?://arxiv\.org/(?:pdf|abs)/([0-9]{4}\.[0-9]{4,5})(?:v\d+)?$")
 
 
+PLAN_ROW = re.compile(r"^\| ([PV]\d+\.\d+) \| \[(.+?)\]\((\S+?)\) \| `([^`]+)` \| (\w+) \|")
+
+
 def parse_papers_md() -> list[dict]:
-    """Return [{id, title, url}] in papers.md order."""
+    """Return [{id, title, url}] in papers.md order (project mode: in plan.md order)."""
+    if PROJECT:
+        return [{"id": m[1], "title": m[2], "url": m[3]} for line in PLAN_MD.read_text(encoding="utf-8").splitlines() if (m := PLAN_ROW.match(line))]
     entries, section, pending = [], None, None
     for line in PAPERS_MD.read_text(encoding="utf-8").splitlines():
         if m := re.match(r"^## (\d+)\. ", line):
@@ -82,8 +107,7 @@ def parse_papers_md() -> list[dict]:
 
 def parse_plan() -> dict[str, tuple[str, str, str]]:
     """Return {id: (url, slug, status)} from the plan.md paper tracker."""
-    row = re.compile(r"^\| (P\d+\.\d+) \| \[.+?\]\((\S+?)\) \| `([^`]+)` \| (\w+) \|")
-    return {m[1]: (m[2], m[3], m[4]) for line in PLAN_MD.read_text(encoding="utf-8").splitlines() if (m := row.match(line))}
+    return {m[1]: (m[3], m[4], m[5]) for line in PLAN_MD.read_text(encoding="utf-8").splitlines() if (m := PLAN_ROW.match(line))}
 
 
 def section_dir(section: int) -> str:
@@ -91,7 +115,7 @@ def section_dir(section: int) -> str:
 
 
 def group_of(slug: str) -> str:
-    """Group folder of a slug: the section of its first paper ID in plan.md (P7.4 = P18.1 → section 7)."""
+    """Group folder of a slug: the section of its first paper ID in plan.md (P7.5 = P18.2 → section 7)."""
     for pid, (_, s, _) in parse_plan().items():
         if s == slug:
             return section_dir(int(pid[1:].split(".")[0]))
@@ -213,7 +237,7 @@ def fetch_source(t: dict, folder: Path, force: bool) -> tuple[str, Path]:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--only", help="comma-separated paper IDs, e.g. P1.1,P7.4")
+    ap.add_argument("--only", help="comma-separated paper IDs, e.g. P1.1,P7.5")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--arxiv-src", action="store_true", help="also download arXiv LaTeX source")

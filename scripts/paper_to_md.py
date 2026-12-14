@@ -2,7 +2,7 @@
 """Convert downloaded papers to Markdown: papers/<NN-group>/<slug>/paper.md + figures/ (group folders: fetch_papers.SECTION_DIRS).
 
 Download first with scripts/fetch_papers.py. Run from the repo root (deps: pyproject.toml + uv.lock):
-  uv run scripts/paper_to_md.py P1.1 P7.4        # by paper ID
+  uv run scripts/paper_to_md.py P1.1 P7.5        # by paper ID
   uv run scripts/paper_to_md.py resnet           # by slug
   uv run scripts/paper_to_md.py --all            # every paper already downloaded
   options: --force (re-convert; wipes figures/), --engine auto|html|pdf
@@ -712,7 +712,7 @@ def convert(t: dict, engine: str, force: bool) -> str:
 
     md, warnings, used = None, [], None
     if engine in ("auto", "html") and t["arxiv_id"]:
-        spec = _read_errata().get("html_duplicate_appendix", {}).get(t["slug"], {})
+        spec = _read_errata().get("html_pdf_figure_crops", {}).get(t["slug"], {})
         html_id = spec.get("arxiv_id", t["arxiv_id"])
         for pattern in ARXIV_HTML:
             url = pattern.format(html_id)
