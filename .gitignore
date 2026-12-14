@@ -24,6 +24,13 @@ Thumbs.db
 .idea/
 .vscode/
 
+# --- Archives / local credentials ---
+*.bundle
+.git-credentials
+*.pem
+*.key
+node_modules/
+
 # --- Temp / partial downloads ---
 *.part
 *.tmp
